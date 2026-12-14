@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Владислав &amp; Александра · 11.06.2027</title>
+<meta name="description" content="Приглашение на семейный ужин Владислава и Александры, 11 июня 2027, Алматы">
+<meta name="theme-color" content="#FAF6EC">
+<link rel="canonical" href="https://alexandravladislove.cz/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://alexandravladislove.cz/">
+<meta property="og:title" content="Владислав &amp; Александра · 11.06.2027">
+<meta property="og:description" content="Приглашаем вас на наш семейный ужин 11 июня 2027 года">
+<meta property="og:image" content="https://alexandravladislove.cz/img/couple.jpg">
+<meta property="og:locale" content="ru_RU">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Forum&family=Jost:wght@300;400;500&family=Marck+Script&family=Caveat:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --milk:#F8F4E9; --paper:#FAF6EC; --apple-soft:#DDE5CF; --rose:#CF7F96;
+    --apple:#C4D2AE; --apple-d:#A9BC8D; --apple-dd:#6F8556;
+    --pink:#EFC3CF; --pink-d:#E2A6B7;
+    --cream:#F6E4A0; --sky:#C1D9E9;
+    --rasp:#C42D65; --ink:#3A3430; --ink-soft:#6E655E; --pencil:#8E857C;
+    /* шрифты как в первом видео */
+    --head:"Forum", "Cormorant Garamond", serif;      /* крупные заглавные заголовки */
+    --body:"Jost", system-ui, sans-serif;              /* тонкий основной текст */
+    --script:"Marck Script", cursive;                  /* каллиграфические фразы */
+    --note:"Caveat", cursive;                          /* карандашные заметки на полях */
+    --serif:"Cormorant Garamond", Georgia, serif;
+    --hand:"Caveat", cursive;
+    /* Лило: рыжий той-пудель */
+    --lilo:#A9592C; --lilo-d:#86421F; --lilo-l:#C27A45;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font-family:var(--body);font-weight:300;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img,svg{display:block}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  b,strong{font-weight:500}
+
+  /* ---------- НАЧАЛО: Лило развязывает конверт ---------- */
+  .intro{min-height:100svh;max-width:none;padding:34px 0 22px;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;
+    background:linear-gradient(180deg,var(--paper) 0%,#F7ECE7 40%,#F5E5E5 72%,var(--paper) 100%)}
+  .intro .eyebrow{font-family:var(--head);font-size:14px;letter-spacing:.3em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:12px;padding:0 20px}
+  .titles{position:relative;width:100%;height:96px;margin-bottom:8px}
+  .titles .t{position:absolute;inset:0;font-family:var(--script);font-size:clamp(30px,8.4vw,38px);line-height:1.15;color:var(--ink);transition:opacity .9s ease, transform .9s ease}
+  .titles .t em{display:block;font-style:normal}
+  .titles .t2{opacity:0;transform:translateY(8px)}
+  .intro.final .t1{opacity:0;transform:translateY(-8px)}
+  .intro.final .t2{opacity:1;transform:none}
+  .scene{width:min(100%,440px,calc(66svh*390/432));height:auto;overflow:visible;margin-top:4px}
+  .scene text{font-family:var(--head)}
+  .scroll-cue{font-family:var(--note);font-size:20px;color:var(--ink-soft)}
+  .curl{fill:none;stroke:#73361A;stroke-width:.85;stroke-linecap:round;opacity:.55}
+  .curl.lt{stroke:#E2A574;opacity:.55}
+  .pkg{transform-box:view-box;transform-origin:195px 330px;transform:rotate(-3deg);filter:drop-shadow(0 14px 16px rgba(120,90,70,.16));transition:transform 1.3s cubic-bezier(.3,.7,.2,1)}
+  .intro.final .pkg{transform:translateY(-12px) scale(1.12) rotate(-1.5deg)}
+  .flap{transform-box:fill-box;transition:transform 1s cubic-bezier(.5,0,.2,1), opacity 1s}
+  .flap.l{transform-origin:left center}.flap.r{transform-origin:right center}
+  .intro.open .flap{transform:scaleX(0);opacity:.2}
+  .wrap-str,.bowloop{transform-box:fill-box;transform-origin:center;transition:opacity .45s, transform .45s}
+  .intro.untied .wrap-str{opacity:0}
+  .intro.untied .bowloop{opacity:0;transform:scale(.2)}
+  #dogWalk{transition:opacity .6s}
+  .sticker{filter:brightness(1.08) saturate(.95) drop-shadow(0 2px 3px rgba(58,52,48,.22))}
+  .intro.final #dogWalk{opacity:0}
+  #dogSit{opacity:0;transform-box:fill-box;transform-origin:bottom center;transform:translateY(8px) scale(.95);transition:opacity .8s .35s, transform .8s .35s}
+  .intro.final #dogSit{opacity:1;transform:none}
+  .leg{transform-box:fill-box;transform-origin:top center}
+  .walking .leg.a{animation:stepA .2s ease-in-out infinite alternate}
+  .walking .leg.b{animation:stepB .2s ease-in-out infinite alternate}
+  @keyframes stepA{from{transform:rotate(32deg)}to{transform:rotate(-30deg)}}
+  @keyframes stepB{from{transform:rotate(-30deg)}to{transform:rotate(32deg)}}
+  .walking .dog-body{animation:none}
+  @keyframes trot{from{transform:translateY(0) rotate(1.2deg)}to{transform:translateY(-4px) rotate(-1.2deg)}}
+  @keyframes gallop{from{transform:translateY(0) rotate(2deg)}to{transform:translateY(-7px) rotate(-3deg)}}
+  .dog-body{transform-box:fill-box;transform-origin:center bottom}
+  .ear{transform-box:fill-box;transform-origin:50% 10%}
+  .walking .ear{animation:flap .2s ease-in-out infinite alternate}
+  @keyframes flap{from{transform:rotate(8deg)}to{transform:rotate(-14deg)}}
+  @keyframes hop{from{transform:translateY(0) rotate(-2deg)}to{transform:translateY(-7px) rotate(2deg)}}
+  @keyframes bob{to{transform:translateY(-2.5px)}}
+  .tailwag{transform-box:fill-box;transform-origin:right bottom;animation:wag .45s ease-in-out infinite alternate}
+  @keyframes wag{to{transform:rotate(-20deg)}}
+  .sit-head{transform-box:view-box;transform-origin:50px 62px;animation:tilt 3.4s ease-in-out infinite}
+  @keyframes tilt{0%,60%,100%{transform:none}75%{transform:rotate(-7deg)}}
+  .intro .scroll-cue{opacity:0;transition:opacity .8s .9s;margin-top:2px}
+  .intro.final .scroll-cue{opacity:1}
+
+
+  /* ---------- общие элементы ---------- */
+  main{position:relative}
+  section{padding:72px 26px;max-width:520px;margin:0 auto;text-align:center;position:relative}
+  h2{font-family:var(--head);font-weight:400;font-size:clamp(38px,11vw,52px);line-height:1;text-transform:uppercase;letter-spacing:.01em;margin-bottom:22px}
+  .lead{font-family:var(--script);font-size:clamp(26px,7.4vw,34px);line-height:1.25;color:var(--ink)}
+  .note{font-family:var(--note);font-size:17px;line-height:1.1;color:var(--pencil)}
+  .soft{color:var(--ink-soft)}
+  p + p{margin-top:12px}
+  .dash{width:38px;height:1px;background:var(--pencil);opacity:.6;margin:30px auto}
+  .sketch{fill:none;stroke:var(--pencil);stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round}
+  .sketch .lt{stroke-width:.7;opacity:.7}
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity 1s ease, transform 1s ease}
+  .reveal.in{opacity:1;transform:none}
+  .btn{display:inline-block;font-family:var(--body);font-weight:400;font-size:15px;letter-spacing:.04em;padding:11px 26px;border-radius:999px;border:1px solid var(--ink);color:var(--ink);text-decoration:none;transition:background .3s,color .3s}
+  .btn:hover{background:var(--ink);color:var(--paper)}
+  .btn.fill{background:var(--rasp);border-color:var(--rasp);color:#fff}
+  .btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+  .tbd{display:inline-block;font-family:var(--note);font-size:16px;color:var(--rose);margin-left:4px}
+
+  /* рваный край (из второго видео) */
+  .tear{display:block;width:100%;height:22px}
+  .tear{fill:var(--apple-soft)}
+  .tear.down{transform:scaleY(-1)}
+  .band{background:var(--apple-soft)}
+  .band section{padding-top:40px;padding-bottom:40px}
+
+  /* ---------- жених и невеста (второе видео) ---------- */
+  .pair{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:20px}
+  .who{display:flex;flex-direction:column;align-items:center}
+  .who .note{font-size:22px;color:var(--ink)}
+  .who .arrow{width:20px;height:28px;margin:2px 0 4px}
+  .figure{position:relative;width:100%;max-width:170px}
+  .figure svg{width:100%;height:auto}
+  .kidframe{position:absolute;left:31%;top:6%;width:38%;aspect-ratio:5/6;background:var(--paper);border:1px solid var(--ink);padding:3px;box-shadow:0 0 0 3px var(--paper),0 0 0 4px var(--ink)}
+  .kidframe .ph{width:100%;height:100%;background:repeating-linear-gradient(135deg,#F3EEE3 0 6px,#EAE3D5 6px 7px);display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--note);font-size:12px;line-height:1;color:var(--pencil);padding:3px;background-size:cover;background-position:center}
+
+  .knew h2{margin-bottom:12px}
+  .greeting{font-family:var(--script);font-size:30px;line-height:1.2;margin:18px 0 12px}
+  .polaroid{width:min(70vw,250px);margin:26px auto 4px;background:var(--paper);padding:10px 10px 34px;transform:rotate(-3deg);box-shadow:0 10px 24px rgba(60,70,40,.18)}
+  .polaroid .ph{aspect-ratio:1;background:repeating-linear-gradient(135deg,#F3EEE3 0 6px,#EAE3D5 6px 7px);display:flex;align-items:center;justify-content:center;font-family:var(--note);font-size:16px;color:var(--pencil);background-size:cover;background-position:center}
+  .polaroid .cap{font-family:var(--note);font-size:18px;color:var(--ink-soft);margin-top:6px}
+
+  /* ---------- история ---------- */
+  .story{text-align:left;position:relative;margin-top:8px;padding-left:30px}
+  .story::before{content:"";position:absolute;left:8px;top:8px;bottom:8px;width:1px;background:var(--pencil);opacity:.5}
+  .st{position:relative;margin-bottom:26px}
+  .st::before{content:"";position:absolute;left:-26px;top:9px;width:9px;height:9px;border-radius:50%;background:var(--paper);border:1px solid var(--ink)}
+  .st.key::before{background:var(--pink-d);border-color:var(--pink-d)}
+  .st h3{font-family:var(--head);font-weight:400;font-size:21px;text-transform:uppercase;letter-spacing:.03em;line-height:1.2}
+
+  /* ---------- когда: полоска с датой (второе видео) ---------- */
+  .cal{background:var(--milk);border-radius:18px;padding:22px 16px 16px;box-shadow:0 10px 30px rgba(120,110,80,.08);max-width:360px;margin:20px auto 0}
+  .cal-title{font-family:var(--head);font-size:22px;letter-spacing:.22em;text-transform:uppercase;margin-bottom:12px}
+  .cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;font-size:17px}
+  .cal-grid .dow{font-size:12px;letter-spacing:.1em;color:var(--apple-dd);padding-bottom:6px;text-transform:uppercase}
+  .cal-grid .d{height:38px;display:flex;align-items:center;justify-content:center;position:relative;color:var(--ink-soft)}
+  .cal-grid .d.hit{color:#fff;font-weight:600;z-index:0}
+  .cal-grid .d.hit svg{position:absolute;inset:-2px;margin:auto;width:44px;height:42px;z-index:-1;fill:var(--rose);animation:beat 2.4s ease-in-out infinite}
+  @keyframes beat{0%,100%{transform:scale(1)}12%{transform:scale(1.14)}24%{transform:scale(1)}36%{transform:scale(1.08)}48%{transform:scale(1)}}
+  .datestrip{display:flex;align-items:center;justify-content:space-between;margin:18px -8px 0;font-family:var(--head)}
+  .datestrip .m{font-size:26px;text-transform:uppercase}
+  .datestrip .d{font-size:22px;color:var(--ink-soft);width:34px}
+  .datestrip .hit{width:56px;height:56px;background:var(--pink);color:var(--ink);font-size:30px;display:flex;align-items:center;justify-content:center}
+  .countdown{display:flex;justify-content:center;align-items:flex-start;gap:6px;margin-top:20px;font-family:var(--head)}
+  .countdown div{display:flex;flex-direction:column;align-items:center;min-width:56px}
+  .countdown b{font-weight:400;font-size:44px;line-height:1}
+  .countdown span{font-family:var(--body);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-top:4px}
+  .countdown i{font-style:normal;font-size:36px;line-height:1.05;color:var(--pencil)}
+
+  /* ---------- программа: сердечки на ниточке ---------- */
+  .prog{margin-top:10px}
+  .pi{display:grid;grid-template-columns:1fr 1fr;align-items:center;text-align:left}
+  .pi .ph{position:relative;width:92px;height:86px;justify-self:center}
+  .pi .ph svg{width:100%;height:100%}
+  .pi .ph time{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding-bottom:8px;font-family:var(--head);font-size:21px;color:var(--ink)}
+  .pi.r .ph{order:2}
+  .pi.r .pt{text-align:right}
+  .pi h3{font-family:var(--head);font-weight:400;font-size:22px;text-transform:uppercase;line-height:1.1}
+  .pi p{font-size:15px;color:var(--ink-soft);line-height:1.45;margin-top:4px}
+  .thread{width:100%;height:46px}
+  .thread path{fill:none;stroke:var(--pencil);stroke-width:1;stroke-dasharray:3 4;vector-effect:non-scaling-stroke}
+
+  /* ---------- место ---------- */
+  .place h3{font-family:var(--head);font-weight:400;font-size:30px;text-transform:uppercase;margin-top:8px}
+  .transfer{margin-top:30px}
+  .transfer ul{list-style:none;margin-top:8px}
+  .transfer li{padding:6px 0;border-bottom:1px solid rgba(142,133,124,.25)}
+
+  /* ---------- дресс-код ---------- */
+  .swatches{display:flex;justify-content:center;gap:10px;margin:22px 0 20px}
+  .swatches i{display:block;width:48px;height:48px}
+  .swatches i.milk{box-shadow:inset 0 0 0 1px #E4DCCB}
+  .dc-block{margin:30px 0 10px}
+  .dc-h{font-family:var(--head);font-weight:400;font-size:24px;letter-spacing:.08em;margin-bottom:8px}
+  .looks{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:18px}
+  .looks.men{grid-template-columns:repeat(5,1fr);max-width:520px;margin-left:auto;margin-right:auto}
+  .dc-slider{position:relative;margin:22px -6px 0}
+  .dc-track{display:flex;align-items:flex-start;transition:height .45s ease;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:12px;padding:4px 6px 14px}
+  .dc-track::-webkit-scrollbar{display:none}
+  .dc-slide{flex:0 0 100%;scroll-snap-align:center;background:var(--milk);border-radius:20px;padding:22px 14px 18px;box-shadow:0 10px 28px rgba(120,110,80,.09);display:flex;flex-direction:column}
+  .dc-slide .group-photo{margin-top:14px}
+  .palette{display:flex;justify-content:center;gap:10px;margin:18px 0 16px}
+  .palette div{display:flex;flex-direction:column;align-items:center;gap:7px}
+  .palette i{display:block;width:50px;height:50px}
+  .palette span{font-family:'Caveat',cursive;font-size:16px;color:var(--ink-soft)}
+  .dc-hint{font-size:19px;margin-top:14px}
+  .dc-arrow{position:absolute;bottom:-9px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(250,246,236,.92);box-shadow:0 4px 12px rgba(0,0,0,.08);font-size:24px;line-height:1;color:var(--ink);cursor:pointer;transition:opacity .3s}
+  .dc-arrow.prev{left:calc(50% - 92px)}.dc-arrow.next{right:calc(50% - 92px)}
+  .dc-arrow[disabled]{opacity:.25;pointer-events:none}
+  .dc-dots{display:flex;justify-content:center;gap:8px;margin-top:4px}
+  .dc-dots button{width:8px;height:8px;border-radius:50%;border:0;padding:0;background:var(--pink);opacity:.45;transition:all .3s;cursor:pointer}
+  .dc-dots button.on{opacity:1;width:22px;border-radius:4px;background:var(--rose)}
+  .group-photo{margin:18px auto 0;max-width:560px}
+  .group-photo img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 10px 28px rgba(120,110,80,.12)}
+  .group-photo figcaption{display:grid;grid-template-columns:repeat(5,1fr);gap:2px;margin-top:8px;font-family:'Caveat',cursive;font-size:17px;line-height:1.05;color:var(--ink-soft)}
+  .looks.men{display:flex;flex-wrap:wrap;justify-content:center}
+  .looks.men .look{width:calc((100% - 32px)/5)}
+  @media (max-width:420px){.looks.men .look{width:calc((100% - 16px)/3)}}
+  .look.ph{padding:6px 6px 8px}
+  .look.ph img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px}
+  .look{background:var(--milk);border-radius:14px;padding:10px 4px 8px;box-shadow:0 6px 18px rgba(120,110,80,.07)}
+  .look svg{display:block;width:100%;height:auto}
+  .look span{display:block;font-family:'Caveat',cursive;font-size:16px;line-height:1.05;color:var(--ink-soft);margin-top:4px}
+  @media (max-width:420px){.looks{grid-template-columns:repeat(2,1fr);gap:10px;max-width:290px;margin-left:auto;margin-right:auto}.looks.men{grid-template-columns:repeat(3,1fr);gap:8px;max-width:330px}}
+
+  /* ---------- анкета ---------- */
+  #rsvpWrap{text-align:left;margin-top:22px}
+  .lilo .f{fill:url(#liloG)}.lilo .fd{fill:url(#liloGd)}.lilo .fl{fill:url(#liloGl)}
+  .f{margin-bottom:22px;border:0}
+  .f > label,.f legend{display:block;font-weight:400;font-size:15px;margin-bottom:8px;color:var(--ink)}
+  .f legend small{display:block;font-weight:300;color:var(--ink-soft);font-size:13px;margin-top:2px}
+  input[type=text],textarea{width:100%;font:inherit;font-weight:300;font-size:16px;background:transparent;border:0;border-bottom:1px solid rgba(58,52,48,.45);padding:8px 2px;color:var(--ink);outline:none;border-radius:0}
+  input[type=text]:focus,textarea:focus{border-bottom-color:var(--apple-dd)}
+  textarea{min-height:70px;resize:vertical}
+  .opts{display:flex;flex-wrap:wrap;gap:8px}
+  .opt input{position:absolute;opacity:0;pointer-events:none}
+  .opt span{display:inline-block;padding:7px 14px;border:1px solid rgba(58,52,48,.4);border-radius:999px;font-size:15px;cursor:pointer;transition:all .25s;background:rgba(255,253,247,.5)}
+  .opt input:checked + span{background:var(--apple-dd);border-color:var(--apple-dd);color:var(--paper)}
+  .opt input:focus-visible + span{outline:2px solid var(--rasp);outline-offset:2px}
+  /* да / нет сердечком и крестиком (второе видео) */
+  .yn{display:flex;gap:40px;justify-content:center}
+  .yn .opt span{border:0;background:none;padding:0;display:flex;flex-direction:column;align-items:center;gap:4px}
+  .yn svg{width:54px;height:50px;transition:transform .25s}
+  .yn svg path{fill:rgba(58,52,48,.12);stroke:var(--ink);stroke-width:1;transition:fill .25s}
+  .yn .opt input:checked + span{background:none;color:var(--ink)}
+  .yn .opt input:checked + span svg{transform:scale(1.12)}
+  .yn .opt.y input:checked + span svg path{fill:var(--pink-d);stroke:var(--rose)}
+  .yn .opt.n input:checked + span svg path{fill:var(--pencil)}
+  .when-yes,.allergy-more{display:none}
+  .yes-hint{text-align:center;margin-top:8px;font-family:var(--note);font-size:20px;color:var(--ink-soft)}
+  #rsvpWrap.yes .yes-hint{display:none}
+  .menu-card{background:var(--paper);border-radius:18px;padding:22px 18px;margin:6px 0 24px;box-shadow:0 6px 20px rgba(58,52,48,.06)}
+  .menu-title{font-family:var(--script);font-size:28px;text-align:center;margin-bottom:2px;color:var(--ink)}
+  .menu-row{margin-bottom:12px}
+  .menu-row .mwho{font-size:15px;color:var(--ink);margin-bottom:6px;text-align:left}
+  #rsvpWrap.yes .when-yes{display:block}
+  .allergy-more.on{display:block;margin-top:12px}
+  .submit{width:100%;padding:14px;border-radius:999px;background:var(--apple-dd);color:var(--paper);font-weight:400;letter-spacing:.06em;margin-top:6px}
+  .submit:disabled{opacity:.6}
+  .thanks{display:none;text-align:center;padding:30px 0}
+  .thanks b{display:block;font-family:var(--head);font-weight:400;font-size:40px;text-transform:uppercase;margin-bottom:8px}
+  #rsvpWrap.sent form{display:none}
+  #rsvpWrap.sent .thanks{display:block}
+  .hint-s{font-size:14px;color:var(--ink-soft)}
+
+  /* ---------- финал ---------- */
+  .final h2{font-size:clamp(46px,14vw,64px)}
+  .final .date{font-family:var(--head);font-size:24px;letter-spacing:.12em}
+  .sign{font-family:var(--script);font-size:34px;line-height:1.15;margin-top:4px}
+  footer{text-align:center;padding:24px 20px 44px}
+  footer .made{font-family:var(--script);font-size:22px;color:var(--ink-soft)}
+  footer .draft{display:block;font-family:var(--note);font-size:16px;color:var(--rose);margin-top:8px}
+
+  /* ---------- «включили?» (второе видео), только если есть музыка ---------- */
+  #sound{position:fixed;inset:0;z-index:80;background:var(--paper);display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;cursor:pointer;transition:opacity .7s}
+  #sound.on{display:flex}
+  #sound.gone{opacity:0;pointer-events:none}
+  #sound b{font-family:var(--head);font-weight:400;font-size:46px;text-transform:uppercase}
+  #sound span{font-family:var(--script);font-size:24px;color:var(--ink-soft)}
+  #sound svg{width:26px;margin-top:22px;animation:nudge 1.6s ease-in-out infinite}
+  @keyframes nudge{50%{transform:translateY(6px)}}
+  .music{position:fixed;right:14px;bottom:14px;z-index:40;width:46px;height:46px;border-radius:50%;background:var(--paper);box-shadow:0 6px 18px rgba(0,0,0,.1);display:none;align-items:center;justify-content:center}
+  .music.on{display:flex}
+
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="heart" viewBox="0 0 42 40">
+      <path d="M21 37C9 28 2 21 2 12.5C2 6.5 6.8 2 12.4 2C16 2 19.2 4 21 7C22.8 4 26 2 29.6 2C35.2 2 40 6.5 40 12.5C40 21 33 28 21 37Z"/>
+    </symbol>
+    <symbol id="tearTop" viewBox="0 0 400 22" preserveAspectRatio="none">
+      <path d="M0 22V12L9 9L17 13L28 6L36 11L47 8L55 14L66 7L78 12L86 5L97 11L108 8L117 13L129 6L138 10L150 4L161 11L170 8L182 13L191 6L203 10L214 5L223 12L235 7L246 12L255 6L267 10L276 4L288 11L297 8L309 13L318 6L330 10L341 5L350 12L362 8L373 13L382 7L391 10L400 6V22Z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- «Включили? Ну тогда погнали» — появляется, только если в настройках есть музыка -->
+<div id="sound" role="button" aria-label="Включить музыку и открыть приглашение">
+  <b>Включили?</b>
+  <span>звук, конечно. ну тогда погнали!</span>
+  <svg viewBox="0 0 24 40" fill="none" stroke="#3A3430" stroke-width="1.4" stroke-linecap="round"><path d="M12 2v34M4 28l8 9 8-9"/></svg>
+</div>
+
+<main id="site">
+
+  <section class="intro" id="intro">
+    <div class="eyebrow" id="eyebrow">сохраните дату</div>
+    <div class="titles">
+      <div class="t t1">У кого-то есть<em>маленький секрет.</em></div>
+      <div class="t t2">Мои любимые люди<em>женятся.</em></div>
+    </div>
+
+    <svg class="scene lilo" viewBox="0 88 390 432" aria-label="Лило развязывает конверт с приглашением">
+      <defs>
+        <linearGradient id="flapL" x1="0" x2="1"><stop offset="0" stop-color="#D3DDC2"/><stop offset="1" stop-color="#C6D2B1"/></linearGradient>
+        <linearGradient id="flapR" x1="0" x2="1"><stop offset="0" stop-color="#BFCCA8"/><stop offset=".12" stop-color="#CFDABD"/><stop offset="1" stop-color="#D3DDC2"/></linearGradient>
+        <radialGradient id="liloG" cx=".38" cy=".3" r=".85"><stop offset="0" stop-color="#C9824B"/><stop offset=".55" stop-color="#A9592C"/><stop offset="1" stop-color="#8A4520"/></radialGradient>
+        <radialGradient id="liloGd" cx=".4" cy=".3" r=".85"><stop offset="0" stop-color="#A85A2E"/><stop offset=".6" stop-color="#86421F"/><stop offset="1" stop-color="#6E3317"/></radialGradient>
+        <radialGradient id="liloGl" cx=".45" cy=".35" r=".8"><stop offset="0" stop-color="#DA9C68"/><stop offset="1" stop-color="#BD7440"/></radialGradient>
+        <filter id="fluff" x="-15%" y="-15%" width="130%" height="130%">
+          <feTurbulence type="fractalNoise" baseFrequency=".55" numOctaves="2" seed="7" result="n"/>
+          <feDisplacementMap in="SourceGraphic" in2="n" scale="4.5" xChannelSelector="R" yChannelSelector="G"/>
+        </filter>
+        <symbol id="paw" viewBox="-12 -12 24 24" width="24" height="24" overflow="visible"><ellipse cx="0" cy="3" rx="5.5" ry="4.6"/><ellipse cx="-6.5" cy="-3" rx="2.3" ry="3"/><ellipse cx="-2.3" cy="-7" rx="2.3" ry="3"/><ellipse cx="2.3" cy="-7" rx="2.3" ry="3"/><ellipse cx="6.5" cy="-3" rx="2.3" ry="3"/></symbol>
+      </defs>
+
+      <!-- конверт / открытка -->
+      <g class="pkg">
+        <rect x="95" y="200" width="200" height="260" rx="2" fill="#FFFDF7"/>
+        <rect x="104" y="209" width="182" height="242" fill="none" stroke="#D9A3B3" stroke-opacity=".9" stroke-width=".8"/>
+        <rect x="108" y="213" width="174" height="234" fill="none" stroke="#D9A3B3" stroke-opacity=".55" stroke-width=".5"/>
+        <text x="195" y="240" text-anchor="middle" font-size="8.5" letter-spacing="2.6" fill="#6E655E">СОХРАНИТЕ ДАТУ</text>
+        <text x="195" y="292" text-anchor="middle" font-size="21" letter-spacing="1.2" fill="#3A3430">ВЛАДИСЛАВ</text>
+        <text x="195" y="318" text-anchor="middle" font-size="22" fill="#CF7F96" style="font-family:'Marck Script',cursive">&amp;</text>
+        <text x="195" y="346" text-anchor="middle" font-size="21" letter-spacing="1.2" fill="#3A3430">АЛЕКСАНДРА</text>
+        <line x1="172" y1="362" x2="218" y2="362" stroke="#D9A3B3" stroke-width=".7"/>
+        <text x="195" y="386" text-anchor="middle" font-size="16" letter-spacing="2" fill="#3A3430">11 · 06 · 27</text>
+        <text x="195" y="404" text-anchor="middle" font-size="8.5" letter-spacing="3" fill="#6E655E">АЛМАТЫ</text>
+
+        <rect class="flap l" x="95" y="200" width="100.5" height="260" fill="url(#flapL)"/>
+        <rect class="flap r" x="195" y="200" width="100" height="260" fill="url(#flapR)"/>
+        <path class="wrap-str" d="M95 380H295" stroke="#EFA2B4" stroke-width="6"/><path class="wrap-str" d="M95 379H295" stroke="#FBD6DF" stroke-width="1.6"/>
+        <g class="bowloop" fill="none" stroke="#EFA2B4" stroke-width="5" stroke-linecap="round">
+          <path d="M195 380C181 366 165 368 167 378C169 388 184 386 195 380Z"/>
+          <path d="M195 380C209 366 225 368 223 378C221 388 206 386 195 380Z"/>
+          <path d="M195 380C191 392 186 401 180 410M195 380C200 393 205 401 212 408"/>
+        </g>
+      </g>
+
+      <!-- свободный конец верёвочки у Лило в зубах -->
+      <path id="str" d="M198 380L-40 140" fill="none" stroke="#EFA2B4" stroke-width="5.5" stroke-linecap="round"/><path id="strHi" d="M198 380L-40 140" fill="none" stroke="#FBD6DF" stroke-width="1.5" stroke-linecap="round"/>
+
+      <!-- Лило идёт (иллюстрация) -->
+      <g id="dogWalk" transform="translate(-180,100)">
+        <g class="dog-body">
+          <ellipse cx="80" cy="100" rx="50" ry="3.6" fill="#3A3430" opacity=".1"/>
+          <!-- раскадровка шага: 12 кадров в одну полосу -->
+          <svg id="runSprite" x="8" y="-25.1" width="145.8" height="147" viewBox="2 0 353 356" overflow="hidden">
+            <image href="img/lilo-run-strip.png" width="4284" height="356"/>
+          </svg>
+        </g>
+      </g>
+
+      <!-- Лило сидит у открытки (иллюстрация) -->
+      <g transform="translate(262,354) scale(1.16)">
+        <g id="dogSit">
+          <defs>
+            <filter id="softEdge" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.6"/></filter>
+            <!-- тело без головы и хвоста -->
+            <mask id="mBody" maskUnits="userSpaceOnUse" x="-50" y="-20" width="220" height="160">
+              <rect x="-50" y="-20" width="220" height="160" fill="#fff"/>
+              <ellipse cx="64" cy="20" rx="33" ry="22" fill="#000" filter="url(#softEdge)"/>
+              <ellipse cx="9" cy="102" rx="10" ry="11" fill="#000" filter="url(#softEdge)"/>
+            </mask>
+            <mask id="mHead" maskUnits="userSpaceOnUse" x="-50" y="-20" width="220" height="160">
+              <ellipse cx="64" cy="22" rx="40" ry="29" fill="#fff" filter="url(#softEdge)"/>
+            </mask>
+            <mask id="mTail" maskUnits="userSpaceOnUse" x="-50" y="-20" width="220" height="160">
+              <ellipse cx="10" cy="102" rx="14" ry="15" fill="#fff" filter="url(#softEdge)"/>
+            </mask>
+          </defs>
+          <ellipse cx="50" cy="122" rx="44" ry="5" fill="#3A3430" opacity=".1">
+            <animate attributeName="rx" values="44;45;44" dur="3.2s" repeatCount="indefinite"/>
+          </ellipse>
+          <!-- дыхание -->
+          <g transform="translate(50 122)"><g>
+            <animateTransform attributeName="transform" type="scale" values="1 1;1.006 1.016;1 1" keyTimes="0;.45;1" dur="3.2s" calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1" repeatCount="indefinite"/>
+            <g transform="translate(-50 -122)">
+              <!-- хвостик виляет -->
+              <g>
+                <animateTransform attributeName="transform" type="rotate" values="0 22 106;10 22 106;-4 22 106;9 22 106;0 22 106;0 22 106" keyTimes="0;.08;.16;.24;.32;1" dur="4.6s" repeatCount="indefinite"/>
+                <image href="img/lilo-sit.png" x="-44.5" y="-8.4" width="207.4" height="138.2" mask="url(#mTail)"/>
+              </g>
+              <image href="img/lilo-sit.png" x="-44.5" y="-8.4" width="207.4" height="138.2" mask="url(#mBody)"/>
+              <!-- голова: наклоняет и смотрит -->
+              <g>
+                <animateTransform attributeName="transform" type="rotate" values="0 64.7 47;0 64.7 47;-6 64.7 47;-6 64.7 47;0 64.7 47;0 64.7 47;4 64.7 47;4 64.7 47;0 64.7 47" keyTimes="0;.18;.26;.42;.5;.68;.74;.86;1" dur="7s" calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1" repeatCount="indefinite"/>
+                <image href="img/lilo-sit.png" x="-44.5" y="-8.4" width="207.4" height="138.2" mask="url(#mHead)"/>
+                <!-- моргает -->
+                <defs><radialGradient id="lidG" cx=".5" cy=".3" r=".7"><stop offset="0" stop-color="#A9592C"/><stop offset="1" stop-color="#7A3A1B"/></radialGradient></defs>
+                <g fill="url(#lidG)">
+                  <ellipse cx="55.7" cy="21.6" rx="2.9" ry="0"><animate attributeName="ry" values="0;0;2.7;0;0" keyTimes="0;.9;.94;.98;1" dur="3.8s" repeatCount="indefinite"/></ellipse>
+                  <ellipse cx="73.1" cy="21.6" rx="2.9" ry="0"><animate attributeName="ry" values="0;0;2.7;0;0" keyTimes="0;.9;.94;.98;1" dur="3.8s" repeatCount="indefinite"/></ellipse>
+                </g>
+                <path d="M53.2 22.6q2.5 1.4 5 0M70.6 22.6q2.5 1.4 5 0" fill="none" stroke="#2E1A12" stroke-width=".6" stroke-linecap="round" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.9;.94;.98;1" dur="3.8s" repeatCount="indefinite"/></path>
+              </g>
+            </g>
+          </g></g>
+        </g>
+      </g>
+    </svg>
+
+    <div class="scroll-cue">листайте вниз ↓</div>
+  </section>
+
+
+  <!-- ЖЕНИХ И НЕВЕСТА + УЗНАЛИ? -->
+  <section class="reveal" style="padding-bottom:20px">
+    <h2>Мы женимся!</h2>
+    <p class="lead" style="font-size:28px">Владислав + Александра</p>
+    <div class="pair">
+      <div class="who">
+        <span class="note">жених</span>
+        <svg class="arrow sketch" viewBox="0 0 20 28"><path d="M10 2C8 10 11 16 10 25M4 19l6 7 6-7"/></svg>
+        <div class="figure">
+          <svg viewBox="0 0 160 200" class="sketch" style="stroke:var(--ink)">
+            <path d="M68 82C52 85 36 90 30 104L24 198M92 82C108 85 124 90 130 104L136 198"/>
+            <path d="M70 82L62 122L77 112M90 82L98 122L83 112"/>
+            <path d="M80 98L72 198M80 98L88 198"/>
+            <path d="M73 88L80 92L73 96ZM87 88L80 92L87 96Z"/>
+            <circle cx="83" cy="140" r="1.6"/><circle cx="83" cy="160" r="1.6"/>
+            <path d="M106 114L118 111L116 118"/>
+            <path d="M34 106C28 92 36 80 50 76M126 106C132 92 124 80 110 76"/>
+            <ellipse cx="51" cy="74" rx="5" ry="4"/><ellipse cx="109" cy="74" rx="5" ry="4"/>
+            <path class="lt" d="M40 140L46 170M120 140L114 170"/>
+          </svg>
+          <div class="kidframe"><div class="ph" id="kidGroom">детское фото Владислава</div></div>
+        </div>
+      </div>
+      <div class="who">
+        <span class="note">невеста</span>
+        <svg class="arrow sketch" viewBox="0 0 20 28"><path d="M10 2C12 10 9 16 10 25M4 19l6 7 6-7"/></svg>
+        <div class="figure">
+          <svg viewBox="0 0 160 200" class="sketch" style="stroke:var(--ink)">
+            <path d="M66 86C74 94 86 94 94 86"/>
+            <path d="M60 86L65 132M100 86L95 132M65 132C74 136 86 136 95 132"/>
+            <path d="M60 86C48 80 38 90 44 101C48 106 55 102 60 97M100 86C112 80 122 90 116 101C112 106 105 102 100 97"/>
+            <path d="M44 101C38 90 42 80 50 76M116 101C122 90 118 80 110 76"/>
+            <ellipse cx="51" cy="74" rx="5" ry="4"/><ellipse cx="109" cy="74" rx="5" ry="4"/>
+            <path d="M65 132C50 152 32 176 18 198H142C128 176 110 152 95 132"/>
+            <path class="lt" d="M72 138C66 160 60 180 54 198M80 138V198M88 138C94 160 100 180 106 198M40 180C60 186 100 186 120 180"/>
+            <path class="lt" d="M70 104l2 2M78 110l2 2M86 104l2 2M74 120l2 2M84 120l2 2"/>
+          </svg>
+          <div class="kidframe"><div class="ph" id="kidBride">детское фото Александры</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <svg class="tear" aria-hidden="true"><use href="#tearTop"/></svg>
+  <div class="band">
+    <section class="knew reveal">
+      <h2>Узнали?</h2>
+      <p class="lead" style="font-size:26px">да-да, это мы!</p>
+      <div class="greeting" id="greeting">Дорогие наши!</div>
+      <p>Время пролетело незаметно, и 11 июня мы станем семьёй. Нам очень хочется провести этот вечер так, как мы любим больше всего: за&nbsp;большим столом, среди самых родных и&nbsp;близких людей.</p>
+      <p>Приглашаем вас на наш семейный ужин в&nbsp;Алматы, в&nbsp;городе яблок и&nbsp;гор, где всё началось по-настоящему.</p>
+      <div class="polaroid"><div class="ph" id="couplePhoto">здесь будет наше фото</div><div class="cap">мы 🤍</div></div>
+    </section>
+  </div>
+  <svg class="tear down" aria-hidden="true"><use href="#tearTop"/></svg>
+
+  <!-- ИСТОРИЯ -->
+  <section class="reveal">
+    <h2>Наша история</h2>
+    <div class="story">
+      <div class="st"><h3>Прага, 2022</h3><p>Наше первое знакомство длилось меньше пяти минут. Иногда этого достаточно.</p></div>
+      <div class="st"><h3>Неделю спустя</h3><p>Случайная встреча в парке: Владислав на роликах, Александра с подругой. С того вечера мы больше не перестаём разговаривать.</p></div>
+      <div class="st"><h3>Вышеград</h3><p>Первые свидания, прогулки по набережной и место, куда мы до сих пор возвращаемся вдвоём. А потом в нашей семье появилась Лило 🐩</p></div>
+      <div class="st"><h3>Чимбулак, 30 декабря</h3><p>Ночь, горы над Алматы и наша фотография, на обороте которой было написано: «Ты будешь моей женой?»</p></div>
+      <div class="st"><h3>11 мая 2027</h3><p>Ровно пять лет со дня знакомства. Наша роспись.</p></div>
+      <div class="st key"><h3>11 июня 2027, Алматы</h3><p>Семейный ужин с самыми родными. С вами.</p></div>
+    </div>
+  </section>
+
+  <!-- КОГДА -->
+  <section class="reveal">
+    <h2>Когда?</h2>
+    <p class="soft">Давайте отметим эту дату в календарях, чтобы точно не забыть</p>
+    <div class="cal" aria-label="11 июня 2027, пятница">
+      <div class="cal-title">Июнь 2027</div>
+      <div class="cal-grid" id="cal"></div>
+    </div>
+    <p class="note" style="margin-top:8px;font-size:19px">пятница, вечер ✶</p>
+    <p class="lead" style="font-size:26px;margin-top:34px">до нашего вечера</p>
+    <div class="countdown" id="count">
+      <div><b id="cd-d">—</b><span>дней</span></div><i>:</i>
+      <div><b id="cd-h">—</b><span>часов</span></div><i>:</i>
+      <div><b id="cd-m">—</b><span>минут</span></div><i>:</i>
+      <div><b id="cd-s">—</b><span>секунд</span></div>
+    </div>
+  </section>
+
+  <!-- ПРОГРАММА -->
+  <section class="reveal">
+    <h2>Программа</h2>
+    <div class="prog" id="prog"></div>
+    <svg viewBox="0 0 220 150" class="sketch" style="width:200px;margin:26px auto 0" aria-hidden="true">
+      <!-- бокалы с бантами (первое видео) -->
+      <g transform="rotate(-12 80 80)"><path d="M70 14C66 40 68 58 80 66C92 58 94 40 90 14Z"/><path class="lt" d="M71 30H89"/><path d="M80 66V122M66 126C72 122 88 122 94 126"/>
+        <path d="M80 92C70 84 62 88 66 94C70 98 76 95 80 92ZM80 92C90 84 98 88 94 94C90 98 84 95 80 92ZM80 92C76 104 70 112 62 118M80 92C84 106 86 114 84 124"/></g>
+      <g transform="rotate(12 140 80)"><path d="M130 14C126 40 128 58 140 66C152 58 154 40 150 14Z"/><path class="lt" d="M131 30H149"/><path d="M140 66V122M126 126C132 122 148 122 154 126"/>
+        <path d="M140 92C130 84 122 88 126 94C130 98 136 95 140 92ZM140 92C150 84 158 88 154 94C150 98 144 95 140 92ZM140 92C144 104 150 112 158 118M140 92C136 106 134 114 136 124"/></g>
+      <path class="lt" d="M104 8l4-6M112 10l6-5M100 14l-5-4"/>
+    </svg>
+  </section>
+
+  <!-- МЕСТО -->
+  <section class="place reveal">
+    <h2>Место</h2>
+    <svg viewBox="0 0 300 90" class="sketch" style="width:260px;margin:0 auto" aria-hidden="true">
+      <path d="M4 80L46 40L66 58L104 14L134 50L156 34L192 70L226 10L258 46L296 80"/>
+      <path class="lt" d="M104 14L96 26L104 23L110 29M226 10L218 24L226 20L233 27"/>
+      <path class="lt" d="M118 80h64M136 80V66L150 58L164 66V80M146 80v-8h8v8"/>
+      <path class="lt" d="M20 84C80 80 220 80 280 84"/>
+    </svg>
+    <h3>Tabi Village</h3>
+    <p class="soft">Алматинская область, Казахстан</p>
+    <div class="btns">
+      <a class="btn" id="map2gis" target="_blank" rel="noopener">Открыть в 2ГИС</a>
+      <a class="btn" id="mapGoogle" target="_blank" rel="noopener">Google Карты</a>
+      <a class="btn" id="mapYandex" target="_blank" rel="noopener">Яндекс Карты</a>
+    </div>
+    <div class="transfer">
+      <p class="lead" style="font-size:26px">трансфер</p>
+      <p class="soft">Мы заберём вас из города и отвезём обратно. Отметьте в анкете, откуда вам удобнее.</p>
+      <ul id="transferList"></ul>
+    </div>
+  </section>
+
+  <!-- ДРЕСС-КОД: слайдер (палитра → девушки → мужчины) -->
+  <section class="reveal">
+    <h2>Дресс-код</h2>
+    <p>Мы будем рады, если вы поддержите атмосферу нашего дня.</p>
+    <div class="dc-slider">
+      <div class="dc-track" id="dcTrack">
+        <div class="dc-slide">
+          <h3 class="dc-h">Наша палитра</h3>
+          <div class="palette">
+            <div><i style="background:#F8F4E9;box-shadow:inset 0 0 0 1px #E4DCCB"></i><span>молочный</span></div>
+            <div><i style="background:#C4D2AE"></i><span>яблочный</span></div>
+            <div><i style="background:#EFC3CF"></i><span>пудровый</span></div>
+            <div><i style="background:#F6E4A0"></i><span>сливочный</span></div>
+            <div><i style="background:#C1D9E9"></i><span>небесный</span></div>
+          </div>
+          <p class="soft">Нежные пастельные оттенки, как летний вечер в яблоневом саду.<br>На следующих слайдах — примеры образов.</p>
+          <p class="note dc-hint">листайте →</p>
+        </div>
+        <div class="dc-slide">
+          <h3 class="dc-h">Для девушек</h3>
+          <p class="soft">Наряд в нежной пастельной палитре: лёгкие платья, юбки и костюмы из струящихся тканей.</p>
+          <figure class="group-photo">
+            <img src="img/dress/girls.jpg" alt="Пять девушек в платьях пастельных оттенков: молочном, яблочном, пудровом, сливочном и небесном" loading="lazy">
+            <figcaption><span>молочный</span><span>яблочный</span><span>пудровый</span><span>сливочный</span><span>небесный</span></figcaption>
+          </figure>
+        </div>
+        <div class="dc-slide">
+          <h3 class="dc-h">Для мужчин</h3>
+          <p class="soft">Классика. А если хочется поддержать нашу палитру, достаточно одного пастельного элемента: рубашки, обуви, платочка, бабочки или галстука.</p>
+          <figure class="group-photo">
+            <img src="img/dress/men.jpg" alt="Пятеро мужчин в классических костюмах, у каждого один пастельный акцент" loading="lazy">
+            <figcaption><span>яблочный галстук</span><span>светлые туфли</span><span>сливочная бабочка</span><span>пудровый платочек</span><span>небесный галстук</span></figcaption>
+          </figure>
+        </div>
+      </div>
+      <button class="dc-arrow prev" type="button" aria-label="Назад">‹</button>
+      <button class="dc-arrow next" type="button" aria-label="Дальше">›</button>
+      <div class="dc-dots" id="dcDots"><button aria-label="Палитра"></button><button aria-label="Девушки"></button><button aria-label="Мужчины"></button></div>
+    </div>
+  </section>
+
+  <!-- ДЕТАЛИ -->
+  <section class="reveal">
+    <h2>Детали</h2>
+    <svg viewBox="0 0 120 130" class="sketch" style="width:96px;margin:0 auto 18px" aria-hidden="true">
+      <!-- букет (первое видео) -->
+      <path d="M60 128L58 70M60 128L48 74M60 128L72 74M60 128L40 84M60 128L80 84"/>
+      <circle cx="58" cy="52" r="11"/><path class="lt" d="M52 48C56 52 60 52 64 48M54 56C58 58 62 57 64 54"/>
+      <circle cx="40" cy="64" r="9"/><circle cx="78" cy="62" r="9"/><circle cx="30" cy="80" r="6"/><circle cx="88" cy="80" r="6"/>
+      <path class="lt" d="M46 40l-4-8M70 40l4-8M58 38V28"/>
+      <path d="M60 104C48 96 40 100 44 106C48 110 56 106 60 104ZM60 104C72 96 80 100 76 106C72 110 64 106 60 104ZM60 104L50 120M60 104L70 120"/>
+    </svg>
+    <p>Пожалуйста, не&nbsp;дарите нам цветы: нам будет очень жаль оставлять их после праздника. Ваши тёплые слова порадуют нас гораздо больше 🤍</p>
+    <div class="dash"></div>
+    <p>Самый главный подарок для нас&nbsp;— ваше присутствие. Если захотите порадовать нас чем-то ещё, будем благодарны за вклад в&nbsp;наш будущий дом.</p>
+    <div class="dash"></div>
+    <p>Если вы планируете прийти с&nbsp;детьми, пожалуйста, обязательно отметьте это в&nbsp;анкете, чтобы мы могли всё заранее продумать.</p>
+    <div class="dash"></div>
+    <p>Пожалуйста, подтвердите присутствие до&nbsp;<b id="deadline">—</b>. Так мы сможем подготовить всё с&nbsp;любовью к&nbsp;каждому.</p>
+  </section>
+
+  <!-- АЛЬБОМ -->
+  <section class="reveal">
+    <svg viewBox="0 0 300 150" class="sketch" style="width:290px;margin:0 auto 14px" aria-hidden="true">
+      <!-- семейный стол (второе видео) -->
+      <path d="M40 86V50C40 34 66 34 66 50V86M92 86V50C92 34 118 34 118 50V86M182 86V50C182 34 208 34 208 50V86M234 86V50C234 34 260 34 260 50V86"/>
+      <path class="lt" d="M46 86V54C46 44 60 44 60 54M98 86V54C98 44 112 44 112 54M188 86V54C188 44 202 44 202 54M240 86V54C240 44 254 44 254 54"/>
+      <path d="M14 86H286"/>
+      <path d="M14 86C12 106 16 126 14 142M286 86C288 106 284 126 286 142M14 142C64 138 110 146 150 142C190 146 236 138 286 142"/>
+      <path class="lt" d="M60 88C62 108 58 126 62 140M110 88C110 110 108 126 112 144M150 88V142M190 88C190 110 192 126 188 144M240 88C238 108 242 126 238 140"/>
+      <path d="M136 86V58M150 86V50M164 86V58M130 86h12M144 86h12M158 86h12"/>
+      <path class="lt" d="M136 54c-2-3 0-7 0-7s2 4 0 7M150 46c-2-3 0-7 0-7s2 4 0 7M164 54c-2-3 0-7 0-7s2 4 0 7"/>
+      <path d="M74 86c-4-6-4-12-2-18h8c2 6 2 12-2 18M76 86v0M222 86c-4-6-4-12-2-18h8c2 6 2 12-2 18"/>
+      <path d="M96 86c0-8 28-8 28 0M196 86c0-8 28-8 28 0"/>
+      <circle cx="104" cy="76" r="5"/><circle cx="115" cy="77" r="4.5"/><circle cx="110" cy="70" r="4.5"/>
+      <circle cx="204" cy="76" r="5"/><circle cx="215" cy="77" r="4.5"/><circle cx="210" cy="70" r="4.5"/>
+      <path class="lt" d="M110 65.5l1-3M210 65.5l1-3"/>
+    </svg>
+    <h2>Общий альбом</h2>
+    <p>Снимайте всё! На празднике будет QR-код: через него все ваши фото и видео соберутся в один общий альбом.</p>
+    <p class="soft">А после праздника кадры можно будет загрузить прямо сюда, на этот сайт.</p>
+    <div class="btns"><a class="btn" id="albumBtn" target="_blank" rel="noopener" aria-disabled="true">Альбом откроется 11 июня</a></div>
+  </section>
+
+  <!-- АНКЕТА -->
+  <svg class="tear" aria-hidden="true"><use href="#tearTop"/></svg>
+  <div class="band">
+    <section class="reveal" id="rsvp">
+      <h2>Анкета гостя</h2>
+      <p>Мы очень стараемся сделать праздник незабываемым, поэтому будем рады, если вы подтвердите присутствие</p>
+      <p class="lead" style="margin-top:6px">до <span id="deadline2">—</span></p>
+      <div id="rsvpWrap">
+        <form id="form" novalidate>
+          <p class="f" id="knownGuest" style="display:none"></p>
+          <div class="f" id="nameField">
+            <label for="f-name">Ваше имя и фамилия</label>
+            <input type="text" id="f-name" name="name" required autocomplete="name" placeholder="Имя Фамилия">
+          </div>
+          <fieldset class="f">
+            <legend style="text-align:center">Придёте?</legend>
+            <div class="yn">
+              <label class="opt y"><input type="radio" name="attend" value="Да" required><span><svg viewBox="0 0 42 40"><path d="M21 37C9 28 2 21 2 12.5C2 6.5 6.8 2 12.4 2C16 2 19.2 4 21 7C22.8 4 26 2 29.6 2C35.2 2 40 6.5 40 12.5C40 21 33 28 21 37Z"/></svg>Да</span></label>
+              <label class="opt n"><input type="radio" name="attend" value="Нет"><span><svg viewBox="0 0 42 40"><path d="M9 5L21 15L33 5L38 10L27 20L38 30L33 35L21 25L9 35L4 30L15 20L4 10Z"/></svg>Нет</span></label>
+            </div>
+            <p class="hint-s yes-hint">после «Да» откроются вопросы про меню, напитки и аллергии</p>
+          </fieldset>
+
+          <div class="when-yes">
+            <fieldset class="f" id="whoField" style="display:none">
+              <legend>Кто из вас будет?</legend>
+              <div class="opts" id="whoOpts"></div>
+            </fieldset>
+            <div class="f" id="plusField">
+              <label for="f-plus">Будете с парой? Напишите имя</label>
+              <input type="text" id="f-plus" name="plus" placeholder="Оставьте пустым, если одни">
+            </div>
+            <div class="f" id="kidsField">
+              <label for="f-kids">Будут ли с вами дети? (сколько и возраст)</label>
+              <input type="text" id="f-kids" name="kids" placeholder="Например: 1 ребёнок, 5 лет">
+            </div>
+            <fieldset class="f">
+              <legend>Нужен трансфер?</legend>
+              <div class="opts" id="transferOpts"></div>
+            </fieldset>
+            <fieldset class="f">
+              <legend>Что предпочитаете из напитков?</legend>
+              <div class="opts">
+                <label class="opt"><input type="checkbox" name="drinks" value="Игристое"><span>Игристое</span></label>
+                <label class="opt"><input type="checkbox" name="drinks" value="Красное вино"><span>Красное вино</span></label>
+                <label class="opt"><input type="checkbox" name="drinks" value="Белое вино"><span>Белое вино</span></label>
+                <label class="opt"><input type="checkbox" name="drinks" value="Крепкие напитки"><span>Крепкие</span></label>
+                <label class="opt"><input type="checkbox" name="drinks" value="Безалкогольные"><span>Безалкогольные</span></label>
+              </div>
+            </fieldset>
+
+            <!-- МЕНЮ И АЛЛЕРГИИ -->
+            <div class="menu-card">
+              <p class="menu-title">меню и аллергии</p>
+              <p class="hint-s" style="text-align:center;margin-bottom:16px">Всё это мы передадим шефу, чтобы каждому было вкусно и безопасно</p>
+
+              <fieldset class="f">
+                <legend>Выберите горячее<small>Для каждого гостя отдельно</small></legend>
+                <div id="menuRows"></div>
+              </fieldset>
+
+              <fieldset class="f">
+                <legend>Есть ли у вас аллергия на продукты?</legend>
+                <div class="opts">
+                  <label class="opt"><input type="radio" name="allergy" value="Нет"><span>Нет</span></label>
+                  <label class="opt"><input type="radio" name="allergy" value="Да"><span>Да, есть</span></label>
+                </div>
+                <div class="allergy-more" id="allergyMore">
+                  <p class="hint-s" style="margin:4px 0 8px">Отметьте всё, что нельзя:</p>
+                  <div class="opts">
+                    <label class="opt"><input type="checkbox" name="allergens" value="Орехи"><span>Орехи</span></label>
+                    <label class="opt"><input type="checkbox" name="allergens" value="Арахис"><span>Арахис</span></label>
+                    <label class="opt"><input type="checkbox" name="allergens" value="Молочные продукты / лактоза"><span>Молочное / лактоза</span></label>
+                    <label class="opt"><input type="checkbox" name="allergens" value="Глютен"><span>Глютен</span></label>
+                    <label class="opt"><input type="checkbox" name="allergens" value="Яйца"><span>Яйца</span></label>
+                    <label class="opt"><input type="checkbox" name="allergens" value="Рыба"><span>Рыба</span></label>
+                    <label class="opt"><input type="checkbox" name="allergens" value="Морепродукты"><span>Морепродукты</span></label>
+                    <label class="opt"><input type="checkbox" name="allergens" value="Мёд"><span>Мёд</span></label>
+                    <label class="opt"><input type="checkbox" name="allergens" value="Цитрусовые"><span>Цитрусовые</span></label>
+                    <label class="opt"><input type="checkbox" name="allergens" value="Ягоды"><span>Ягоды</span></label>
+                    <label class="opt"><input type="checkbox" name="allergens" value="Кунжут"><span>Кунжут</span></label>
+                  </div>
+                  <div style="margin-top:12px">
+                    <label for="f-allergy" class="hint-s">У кого именно и насколько серьёзно</label>
+                    <input type="text" id="f-allergy" name="allergyNote" placeholder="Например: у Саши сильная аллергия на фундук">
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset class="f" style="margin-bottom:0">
+                <legend>Особенности питания</legend>
+                <div class="opts">
+                  <label class="opt"><input type="checkbox" name="diet" value="Не ем свинину"><span>Не ем свинину</span></label>
+                  <label class="opt"><input type="checkbox" name="diet" value="Вегетарианское меню"><span>Вегетарианец</span></label>
+                  <label class="opt"><input type="checkbox" name="diet" value="Не ем рыбу"><span>Не ем рыбу</span></label>
+                  <label class="opt"><input type="checkbox" name="diet" value="Не ем острое"><span>Не ем острое</span></label>
+                </div>
+                <input type="text" name="dietNote" placeholder="Другое" style="margin-top:10px">
+              </fieldset>
+            </div>
+          </div>
+
+          <div class="f">
+            <label for="f-msg">Пара слов для нас</label>
+            <textarea id="f-msg" name="message" placeholder="Необязательно, но очень приятно 🤍"></textarea>
+          </div>
+          <p class="hint-s" id="formErr" style="color:#B5536F;display:none;margin-bottom:10px">Пожалуйста, отметьте, придёте ли вы (и напишите имя, если поле есть).</p>
+          <button class="submit" type="submit">Отправить</button>
+        </form>
+        <div class="thanks" role="status">
+          <b id="thanksTitle">Спасибо!</b>
+          <p id="thanksText">Мы получили ваш ответ и очень ждём встречи.</p>
+          <p class="hint-s" id="thanksDraft" style="display:none;margin-top:10px">(черновик: ответы пока никуда не отправляются)</p>
+        </div>
+      </div>
+    </section>
+  </div>
+  <svg class="tear down" aria-hidden="true"><use href="#tearTop"/></svg>
+
+  <!-- КОНТАКТЫ -->
+  <section class="reveal" style="padding-bottom:20px">
+    <p class="lead" style="font-size:26px">остались вопросы?</p>
+    <p id="contact" style="margin-top:8px"></p>
+  </section>
+
+  <!-- ФИНАЛ -->
+  <section class="final reveal">
+    <svg viewBox="0 0 200 150" class="sketch" style="width:190px;margin:0 auto 10px" aria-hidden="true">
+      <!-- кольца (первое видео) -->
+      <ellipse cx="80" cy="92" rx="42" ry="40"/><ellipse class="lt" cx="80" cy="92" rx="36" ry="34"/>
+      <ellipse cx="122" cy="100" rx="40" ry="38"/><ellipse class="lt" cx="122" cy="100" rx="34" ry="32"/>
+      <path d="M68 52L80 38L92 52L80 60Z"/><path class="lt" d="M68 52H92M74 45L80 52L86 45M80 38V60"/>
+      <path class="lt" d="M80 30v-8M68 34l-5-6M92 34l5-6"/>
+    </svg>
+    <h2>Ждём вас!</h2>
+    <p class="date">11.06.2027</p>
+    <p style="margin-top:18px">за нашим семейным столом</p>
+    <p class="note" style="font-size:20px;margin-top:14px">ваши</p>
+    <div class="sign">Владислав и Александра</div>
+  </section>
+
+  <footer>
+    <div class="made">Этот сайт с любовью сделала невеста — Александра 🤍</div>
+    <span class="draft" id="draftNote">черновик · время, трансфер, фото и контакты временные</span>
+  </footer>
+</main>
+
+<button class="music" id="music" aria-label="Музыка">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3A3430" stroke-width="1.6" stroke-linecap="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>
+</button>
+
+<script src="guests.js"></script>
+<script>
+/* ===================== НАСТРОЙКИ =====================
+   Всё, что нужно поменять, находится здесь.            */
+const CONFIG = {
+  // Ссылка на место в Google Картах (можно вставить точную ссылку «Поделиться» из Google Maps)
+  googleMaps: "",
+
+  // Выбор горячего в анкете. Поменяйте варианты, когда утвердите меню с шефом.
+  menu: ["Говядина", "Курица", "Рыба", "Вегетарианское блюдо"],
+
+  // Начало вечера (время Алматы, UTC+5). Используется для счётчика.
+  date: "2027-06-11T16:00:00+05:00",
+
+  // Программа. tbd: true показывает пометку «уточняется».
+  program: [
+    { time: "16:00", title: "Сбор гостей",  text: "Приезжайте чуть раньше: обнимемся, познакомимся и выдохнем.", tbd: true },
+    { time: "17:00", title: "Церемония",    text: "Самый трогательный момент вечера: наши клятвы.", tbd: true },
+    { time: "18:00", title: "Семейный ужин", text: "Большой стол, тёплые слова, музыка и танцы.", tbd: true },
+    { time: "23:00", title: "Завершение", text: "Проводим вечер и развезём всех по домам.", tbd: true }
+  ],
+
+  // Точки трансфера.
+  transfer: [
+    { name: "Точка 1, место уточняется", time: "15:00", tbd: true },
+    { name: "Точка 2, место уточняется", time: "15:00", tbd: true }
+  ],
+  transferBack: "Обратно: после завершения вечера",
+
+  // До какого числа ждём ответы.
+  rsvpDeadline: "1 марта 2027",
+
+  // Фото: положите файлы в эту папку и впишите имена, например "vlad-kid.jpg".
+  photos: { groomKid: "img/groom-kid.jpg", brideKid: "img/bride-kid.jpg", couple: "img/couple.jpg" },
+
+  // Куда отправлять ответы анкеты (ссылка Google Apps Script). Пока пусто = черновик.
+  rsvpEndpoint: "",
+
+  // Ссылка на общий фотоальбом. Пока пусто = кнопка неактивна.
+  albumUrl: "",
+
+  // Контакт для вопросов гостей. Пока пусто = текст-заглушка.
+  contact: { name: "", phone: "", telegram: "" },
+
+  // Фоновая музыка (путь к mp3 в этой папке, например "music.mp3").
+  // Если указана, в начале появится экран «Включили? Ну тогда погнали!»
+  music: "",
+
+  // Показывать пометку «черновик» внизу страницы.
+  draft: true
+};
+/* ===================================================== */
+
+const $ = s => document.querySelector(s);
+
+/* Именное приглашение: ссылка вида index.html?to=olya-sasha (список гостей в guests.js) */
+const params = new URLSearchParams(location.search);
+const GUEST = (window.GUESTS || []).find(g => g.id === params.get("to")) || null;
+const guestNames = GUEST ? GUEST.names.join(" и ") : "";
+(() => {
+  let greet = params.get("g");
+  if (GUEST){
+    greet = GUEST.greeting;
+    $("#eyebrow").textContent = guestNames;
+    document.title = guestNames + ", вам приглашение от Владислава и Александры";
+  }
+  if (greet) $("#greeting").textContent = greet.trim().replace(/[!.]*$/, "") + "!";
+})();
+
+/* Фото из настроек */
+[["groomKid","#kidGroom"],["brideKid","#kidBride"],["couple","#couplePhoto"]].forEach(([k, sel]) => {
+  const src = CONFIG.photos[k]; if (!src) return;
+  const el = $(sel); el.textContent = ""; el.style.backgroundImage = `url("${src}")`;
+});
+
+/* ----- Начало: Лило идёт, тянет верёвочку, бант развязывается, конверт раскрывается ----- */
+const intro = $("#intro"), str = $("#str"), strHi = $("#strHi"), dog = $("#dogWalk"), runSprite = $("#runSprite");
+const KNOT = { x: 198, y: 380 };
+function strPath(ax, ay, bx, by, sag){
+  const d = `M${ax} ${ay}Q${(ax+bx)/2 - 10} ${(ay+by)/2 + sag} ${bx} ${by}`;
+  str.setAttribute("d", d); strHi.setAttribute("d", d);
+}
+function showFinal(){
+  intro.classList.add("untied", "open", "final");
+  str.style.opacity = 0; strHi.style.opacity = 0; dog.classList.remove("walking");
+}
+function playIntro(){
+  dog.classList.add("walking");
+  let t0 = null, untieT = null, done = false;
+  const frame = now => {
+    if (t0 === null) t0 = now;
+    const t = now - t0;
+    const p = Math.min(1, Math.max(0, (t - 500) / 3400));
+    const x = -180 + 410 * p;                    // от левого края до правого
+    dog.setAttribute("transform", `translate(${x},100)`);
+    if (p < 1) runSprite.setAttribute("viewBox", `${357 * (Math.floor(t / 85) % 12) + 2} 0 353 356`);
+    const mx = x + 127, my = 137.5;                // где у Лило рот
+    if (untieT === null){
+      const d = Math.hypot(mx - KNOT.x, my - KNOT.y);
+      strPath(KNOT.x, KNOT.y, mx, my, Math.max(0, Math.min(80, (420 - d) * .4)));
+      if (mx > KNOT.x + 95){ untieT = t; intro.classList.add("untied"); }
+    } else {
+      const u = Math.min(1, (t - untieT) / 700), e = u*u*(3 - 2*u);
+      strPath(KNOT.x + (mx - KNOT.x)*e, KNOT.y + (my - KNOT.y)*e, mx, my, 10*(1 - e));
+      if (u >= 1){ str.style.opacity = 0; strHi.style.opacity = 0; }
+    }
+    if (p >= 1 && !done){
+      done = true; dog.classList.remove("walking");
+      setTimeout(() => intro.classList.add("open"), 250);
+      setTimeout(() => intro.classList.add("final"), 1150);
+    }
+    if (p < 1 || (untieT !== null && t - untieT < 720)) requestAnimationFrame(frame);
+  };
+  requestAnimationFrame(frame);
+}
+function startIntro(){
+  if (location.hash === "#site" || matchMedia("(prefers-reduced-motion: reduce)").matches) showFinal();
+  else (document.fonts ? document.fonts.ready : Promise.resolve()).then(playIntro);
+}
+
+
+/* ----- Кудряшки Лило: мелкие завитки внутри силуэта ----- */
+(() => {
+  const NS = "http://www.w3.org/2000/svg";
+  document.querySelectorAll("[data-curls]").forEach(g => {
+    const shapes = [...g.children].filter(e => e.isPointInFill);
+    const svg = g.ownerSVGElement, pt = svg.createSVGPoint(), bb = g.getBBox();
+    let n = Math.round(bb.width * bb.height / 38), tries = n * 4;
+    while (n > 0 && tries-- > 0){
+      pt.x = bb.x + Math.random() * bb.width; pt.y = bb.y + Math.random() * bb.height;
+      if (!shapes.some(sh => sh.isPointInFill(pt))) continue;
+      n--;
+      const r = 1.4 + Math.random() * 1.5, p = document.createElementNS(NS, "path");
+      p.setAttribute("d", `M${(pt.x - r).toFixed(1)} ${pt.y.toFixed(1)}a${r.toFixed(1)} ${r.toFixed(1)} 0 1 1 ${(r*1.5).toFixed(1)} ${(r*.9).toFixed(1)}`);
+      p.setAttribute("transform", `rotate(${Math.round(Math.random()*360)} ${pt.x.toFixed(1)} ${pt.y.toFixed(1)})`);
+      p.setAttribute("class", Math.random() < .62 ? "curl" : "curl lt");
+      g.appendChild(p);
+    }
+  });
+})();
+
+/* «Включили?» и музыка */
+let audio = null;
+function startMusic(){
+  if (!CONFIG.music || audio) return;
+  audio = new Audio(CONFIG.music); audio.loop = true; audio.volume = .5;
+  audio.play().catch(()=>{}); $("#music").classList.add("on");
+}
+const sound = $("#sound");
+if (CONFIG.music && location.hash !== "#site"){
+  sound.classList.add("on");
+  sound.addEventListener("click", () => { startMusic(); sound.classList.add("gone"); setTimeout(() => sound.remove(), 800); startIntro(); });
+} else {
+  sound.remove(); startIntro();
+}
+$("#music").addEventListener("click", () => { if (!audio) return; audio.paused ? audio.play() : audio.pause(); });
+
+/* ----- Появление блоков при прокрутке ----- */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .12 });
+document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+
+/* ----- Счётчик ----- */
+function tick(){
+  const t = Math.max(0, new Date(CONFIG.date) - new Date());
+  const pad = n => String(n).padStart(2, "0");
+  $("#cd-d").textContent = Math.floor(t / 864e5);
+  $("#cd-h").textContent = pad(Math.floor(t / 36e5) % 24);
+  $("#cd-m").textContent = pad(Math.floor(t / 6e4) % 60);
+  $("#cd-s").textContent = pad(Math.floor(t / 1e3) % 60);
+}
+tick(); setInterval(tick, 1000);
+
+/* ----- Карты ----- */
+$("#map2gis").href = "https://2gis.kz/almaty/search/" + encodeURIComponent("Tabi Village");
+$("#mapGoogle").href = CONFIG.googleMaps || ("https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("Tabi Village Almaty"));
+$("#mapYandex").href = "https://yandex.kz/maps/?text=" + encodeURIComponent("Tabi Village Алматинская область");
+
+/* ----- Дресс-код: слайдер ----- */
+(() => {
+  const tr = $("#dcTrack"); if (!tr) return;
+  const box = tr.parentElement, dots = [...box.querySelectorAll(".dc-dots button")];
+  const prev = box.querySelector(".prev"), next = box.querySelector(".next");
+  const n = tr.children.length, idx = () => Math.round(tr.scrollLeft / (tr.children[0].offsetWidth + 12));
+  const go = i => tr.scrollTo({ left: tr.children[Math.max(0, Math.min(n - 1, i))].offsetLeft - tr.offsetLeft - 6 });
+  const fit = i => { tr.style.height = (tr.children[i].offsetHeight + 18) + "px"; };
+  const upd = () => { const i = idx(); fit(i); dots.forEach((d, k) => d.classList.toggle("on", k === i)); prev.disabled = i === 0; next.disabled = i === n - 1; };
+  dots.forEach((d, k) => d.onclick = () => go(k));
+  prev.onclick = () => go(idx() - 1); next.onclick = () => go(idx() + 1);
+  tr.addEventListener("scroll", () => requestAnimationFrame(upd), { passive: true });
+  addEventListener("resize", upd); tr.querySelectorAll("img").forEach(im => im.addEventListener("load", upd));
+  upd();
+})();
+
+/* ----- Дресс-код: примеры образов ----- */
+(() => {
+  const SK = "#F1D5C2", SKD = "#D9B39C", LN = "#8E857C";
+  const W = [
+    { c:"#EFC3CF", d:"#E2A6B7", hair:"#6B4A35", style:"slip",   t:"пудровое миди", photo:"img/dress/w-pink.jpg" },
+    { c:"#C1D9E9", d:"#A5C3D8", hair:"#C9A06A", style:"aline",  t:"небесное в пол", photo:"img/dress/w-blue.jpg" },
+    { c:"#C4D2AE", d:"#A9BC8E", hair:"#3E2C22", style:"wrap",   t:"яблочное на запáх", photo:"img/dress/w-green.jpg" },
+    { c:"#F6E4A0", d:"#E6CF7E", hair:"#8A5A3B", style:"column", t:"сливочное лёгкое", photo:"img/dress/w-yellow.jpg" },
+  ];
+  const M = [
+    { suit:"#3F4A5C", acc:"#EFC3CF", hair:"#3E2C22", a:"shirt",  t:"рубашка", photo:"img/dress/m-shirt.jpg" },
+    { suit:"#8C9096", acc:"#F6E4A0", hair:"#6B4A35", a:"shoes",  t:"обувь", photo:"img/dress/m-shoes.jpg" },
+    { suit:"#CDBFA6", acc:"#C1D9E9", hair:"#2F2520", a:"square", t:"платочек", photo:"img/dress/m-square.jpg" },
+    { suit:"#3F4A5C", acc:"#C4D2AE", hair:"#8A5A3B", a:"bow",    t:"бабочка", photo:"img/dress/m-bow.jpg" },
+    { suit:"#5C5F66", acc:"#EFC3CF", hair:"#3E2C22", a:"tie",    t:"галстук", photo:"img/dress/m-tie.jpg" },
+  ];
+  const dress = {
+    slip:  (c,d) => `<path d="M47 50Q60 46 73 50L72 90Q80 140 84 186L36 186Q40 140 48 90Z" fill="${c}"/><path d="M48 90Q60 94 72 90" stroke="${d}" fill="none"/><path d="M50 51L49 40M70 51L71 40" stroke="${d}" stroke-width="1.4"/><path d="M52 120Q54 160 50 184M66 118Q68 156 72 184" stroke="${d}" fill="none" opacity=".7"/>`,
+    aline: (c,d) => `<path d="M45 50Q60 58 75 50L74 90L100 196Q60 206 20 196L46 90Z" fill="${c}"/><ellipse cx="44" cy="54" rx="8" ry="7" fill="${c}" stroke="${d}"/><ellipse cx="76" cy="54" rx="8" ry="7" fill="${c}" stroke="${d}"/><path d="M46 90Q60 95 74 90" stroke="${d}" fill="none" stroke-width="2"/><path d="M52 100L40 194M60 100V200M68 100L80 194" stroke="${d}" fill="none" opacity=".6"/>`,
+    wrap:  (c,d) => `<path d="M43 48L55 47L60 72L65 47L77 48L75 90Q86 140 90 174Q60 184 30 174Q34 140 45 90Z" fill="${c}"/><path d="M30 174Q36 184 42 176Q48 186 54 178Q60 188 66 178Q72 186 78 176Q84 184 90 174" fill="${c}" stroke="${d}"/><path d="M45 90Q60 96 75 90M72 92Q76 104 70 116" stroke="${d}" fill="none" stroke-width="1.6"/><path d="M55 47L60 72L65 47" stroke="${d}" fill="none"/>`,
+    column:(c,d) => `<path d="M45 58L76 45L74 90Q77 150 73 214L47 214Q43 150 46 90Z" fill="${c}"/><path d="M76 45Q70 52 66 60" stroke="${d}" fill="none" stroke-width="1.6"/><path d="M46 90Q60 94 74 90M66 150L68 214" stroke="${d}" fill="none" opacity=".8"/>`,
+  };
+  const woman = w => {
+    const long = w.style === "column", hem = {slip:186, aline:198, wrap:180, column:214}[w.style];
+    return `<svg viewBox="0 0 120 240" aria-hidden="true">
+      <ellipse cx="60" cy="230" rx="30" ry="4" fill="#3A3430" opacity=".07"/>
+      ${long ? "" : `<path d="M54 ${hem-4}V224M66 ${hem-4}V224" stroke="${SK}" stroke-width="5.5" stroke-linecap="round"/>`}
+      <path d="M48 227h9M63 227h9" stroke="${w.d}" stroke-width="4" stroke-linecap="round"/>
+      <path d="M57 32h6v18h-6z" fill="${SK}"/>
+      <path d="M44 ${w.style==="column"?60:52}Q38 86 36 118M76 52Q82 86 84 118" stroke="${SK}" stroke-width="5" fill="none" stroke-linecap="round"/>
+      ${dress[w.style](w.c, w.d)}
+      <path d="M40 18Q42 2 60 3Q78 2 80 18Q82 34 78 46Q74 30 72 22Q60 26 48 22Q46 30 42 46Q38 34 40 18Z" fill="${w.hair}"/>
+      <ellipse cx="60" cy="22" rx="10.5" ry="12.5" fill="${SK}"/>
+      <path d="M49 18Q55 8 70 13Q66 9 60 9Q50 10 49 18Z" fill="${w.hair}"/>
+      <path d="M56 28Q60 30 64 28" stroke="${SKD}" fill="none" stroke-width="1"/>
+    </svg><span>${w.t}</span>`;
+  };
+  const man = m => {
+    const acc = {
+      tie:    `<path d="M58.5 48h3l1.5 26-3 6-3-6z" fill="${m.acc}"/>`,
+      square: `<path d="M57.5 48h5l1 22-3.5 5-3.5-5z" fill="#B9B4AE"/><path d="M68 62l8-3 1 6-9 1z" fill="${m.acc}"/>`,
+      bow:    `<path d="M60 50l-7-4v8zM60 50l7-4v8z" fill="${m.acc}"/><circle cx="60" cy="50" r="1.8" fill="${m.acc}"/>`,
+      shirt:  `<path d="M52 45L60 82L68 45Z" fill="${m.acc}"/><path d="M52 45L57 52L60 48L63 52L68 45" fill="${m.acc}" stroke="#000" stroke-opacity=".15"/>`,
+      shoes:  `<path d="M58.5 48h3l1.5 26-3 6-3-6z" fill="#B9B4AE"/>`,
+    }[m.a];
+    const shoe = m.a === "shoes" ? m.acc : "#2E2824";
+    return `<svg viewBox="0 0 120 240" aria-hidden="true">
+      <ellipse cx="60" cy="230" rx="30" ry="4" fill="#3A3430" opacity=".07"/>
+      <path d="M45 120L47 224H58L60 132L62 224H73L75 120Z" fill="${m.suit}"/><path d="M60 132V222" stroke="#000" opacity=".12"/>
+      <path d="M44 226h14M62 226h14" stroke="${shoe}" stroke-width="${m.a === "shoes" ? 6.5 : 5}" stroke-linecap="round"/>
+      <path d="M57 32h6v16h-6z" fill="${SK}"/>
+      <path d="M40 56Q36 90 37 124M80 56Q84 90 83 124" stroke="${m.suit}" stroke-width="10" fill="none" stroke-linecap="round"/>
+      <circle cx="37" cy="128" r="4" fill="${SK}"/><circle cx="83" cy="128" r="4" fill="${SK}"/>
+      <path d="M38 50Q60 42 82 50L84 128Q60 134 36 128Z" fill="${m.suit}"/>
+      <path d="M52 45L60 82L68 45Z" fill="#FBF9F4"/>
+      <path d="M52 45L55 70L60 82M68 45L65 70L60 82" stroke="#000" stroke-opacity=".22" fill="none"/>
+      <circle cx="60" cy="96" r="1.4" fill="#000" opacity=".25"/><circle cx="60" cy="108" r="1.4" fill="#000" opacity=".25"/>
+      ${acc}
+      <ellipse cx="60" cy="22" rx="10.5" ry="12.5" fill="${SK}"/>
+      <path d="M49 20Q48 6 60 6Q73 6 71 20Q69 12 60 12Q52 12 49 20Z" fill="${m.hair}"/>
+      <path d="M56 28Q60 30 64 28" stroke="${SKD}" fill="none" stroke-width="1"/>
+    </svg><span>${m.t}</span>`;
+  };
+  // если у образа указано фото (img/dress/...), показываем его вместо рисунка
+  const card = (x, f) => x.photo
+    ? `<div class="look ph"><img src="${x.photo}" alt="${x.t}" loading="lazy"><span>${x.t}</span></div>`
+    : `<div class="look">${f(x)}</div>`;
+  const put = (id, arr, f) => { const el = $(id); if (el) el.innerHTML = arr.map(x => card(x, f)).join(""); };
+  put("#looksW", W, woman); put("#looksM", M, man);
+})();
+
+/* ----- Календарь: июнь 2027, 11-е сердечком ----- */
+(() => {
+  const cal = $("#cal"); if (!cal) return;
+  ["пн","вт","ср","чт","пт","сб","вс"].forEach(d => cal.insertAdjacentHTML("beforeend", `<div class="dow">${d}</div>`));
+  const first = (new Date(2027, 5, 1).getDay() + 6) % 7;
+  for (let i = 0; i < first; i++) cal.insertAdjacentHTML("beforeend", `<div></div>`);
+  for (let d = 1; d <= 30; d++)
+    cal.insertAdjacentHTML("beforeend", d === 11
+      ? `<div class="d hit"><svg viewBox="0 0 42 40"><use href="#heart"/></svg>${d}</div>`
+      : `<div class="d">${d}</div>`);
+})();
+
+/* ----- Программа: сердечки на ниточке ----- */
+const tbd = on => on ? `<span class="tbd">уточняется</span>` : "";
+const P = CONFIG.program;
+$("#prog").innerHTML = P.map((p, i) => `
+  <div class="pi ${i % 2 ? "r" : "l"}">
+    <div class="ph"><svg viewBox="0 0 42 40" fill="#EFC3CF"><use href="#heart"/></svg><time>${p.time}</time></div>
+    <div class="pt"><h3>${p.title}</h3><p>${p.text}</p>${tbd(p.tbd)}</div>
+  </div>` + (i < P.length - 1
+    ? `<svg class="thread" viewBox="0 0 300 46" preserveAspectRatio="none" aria-hidden="true"><path d="${i % 2 ? "M225 0C225 30 75 16 75 46" : "M75 0C75 30 225 16 225 46"}"/></svg>`
+    : "")).join("");
+
+/* ----- Трансфер ----- */
+$("#transferList").innerHTML = CONFIG.transfer.map(t =>
+  `<li><b>${t.time}</b> · ${t.name}${tbd(t.tbd)}</li>`).join("") + `<li>${CONFIG.transferBack}</li>`;
+$("#transferOpts").innerHTML = CONFIG.transfer.map(t =>
+  `<label class="opt"><input type="radio" name="transfer" value="${t.name}"><span>${t.name.split(",")[0]}</span></label>`).join("")
+  + `<label class="opt"><input type="radio" name="transfer" value="Доберусь сам(а)"><span>Доберусь сам(а)</span></label>`;
+
+/* ----- Анкета под конкретного гостя ----- */
+if (GUEST){
+  $("#nameField").style.display = "none";
+  const k = $("#knownGuest"); k.style.display = "block";
+  k.innerHTML = `Ответ от: <b>${guestNames}</b>`;
+  if (GUEST.names.length > 1){
+    $("#whoField").style.display = "block";
+    $("#whoOpts").innerHTML = GUEST.names.map(n =>
+      `<label class="opt"><input type="checkbox" name="who" value="${n}" checked><span>${n}</span></label>`).join("");
+  }
+  if (!GUEST.plusOne) $("#plusField").style.display = "none";
+  if (GUEST.kids === false) $("#kidsField").style.display = "none";
+}
+
+/* ----- Тексты из настроек ----- */
+$("#deadline").textContent = CONFIG.rsvpDeadline;
+$("#deadline2").textContent = CONFIG.rsvpDeadline;
+if (CONFIG.albumUrl){ const a = $("#albumBtn"); a.href = CONFIG.albumUrl; a.removeAttribute("aria-disabled"); a.textContent = "Открыть альбом"; }
+const c = CONFIG.contact;
+$("#contact").innerHTML = c.name
+  ? `Пишите или звоните: <b>${c.name}</b><div class="btns">${c.phone ? `<a class="btn" href="tel:${c.phone.replace(/\s/g,"")}">Позвонить</a>` : ""}${c.telegram ? `<a class="btn" href="https://t.me/${c.telegram.replace("@","")}" target="_blank" rel="noopener">Написать</a>` : ""}</div>`
+  : `Контакт для вопросов появится здесь чуть позже <span class="tbd">уточняется</span>`;
+if (!CONFIG.draft) $("#draftNote").remove();
+
+/* ----- Анкета ----- */
+const form = $("#form"), wrap = $("#rsvpWrap");
+function menuPeople(){
+  let people = GUEST ? GUEST.names.slice() : ["Для вас"];
+  if (GUEST && GUEST.names.length > 1){
+    const ticked = [...form.querySelectorAll('input[name="who"]:checked')].map(i => i.value);
+    if (ticked.length) people = ticked;
+  }
+  const plus = (form.elements["plus"].value || "").trim();
+  if (plus) people.push(plus);
+  return people;
+}
+function renderMenu(){
+  const box = $("#menuRows"), people = menuPeople();
+  const keep = {}; box.querySelectorAll("input:checked").forEach(i => keep[i.dataset.who] = i.value);
+  box.innerHTML = people.map((n, i) => `<div class="menu-row">${people.length > 1 || GUEST ? `<div class="mwho">${n}</div>` : ""}<div class="opts">${
+    CONFIG.menu.map(m => `<label class="opt"><input type="radio" name="menu_${i}" data-who="${n}" value="${m}"${keep[n] === m ? " checked" : ""}><span>${m}</span></label>`).join("")
+  }</div></div>`).join("");
+}
+renderMenu();
+form.elements["plus"].addEventListener("input", renderMenu);
+form.addEventListener("change", e => {
+  if (e.target.name === "who") renderMenu();
+  wrap.classList.toggle("yes", form.elements["attend"].value === "Да");
+  $("#allergyMore").classList.toggle("on", form.elements["allergy"].value === "Да");
+});
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  const who = GUEST ? guestNames : form.elements["name"].value.trim();
+  if (!who || !form.elements["attend"].value){ $("#formErr").style.display = "block"; return; }
+  $("#formErr").style.display = "none";
+  const data = new FormData(form);
+  const payload = {
+    guestId: GUEST ? GUEST.id : "", name: who, who: data.getAll("who").join(", "),
+    attend: data.get("attend"), plus: data.get("plus") || "", kids: data.get("kids") || "",
+    transfer: data.get("transfer") || "", drinks: data.getAll("drinks").join(", "),
+    allergy: data.get("allergy") || "", allergens: data.getAll("allergens").join(", "),
+    allergyNote: data.get("allergyNote") || "",
+    diet: [...data.getAll("diet"), data.get("dietNote") || ""].filter(Boolean).join(", "),
+    menu: [...$("#menuRows").querySelectorAll("input:checked")].map(i => i.dataset.who + ": " + i.value).join("; "),
+    message: data.get("message") || "", sentAt: new Date().toISOString()
+  };
+  const btn = form.querySelector(".submit"); btn.disabled = true; btn.textContent = "Отправляем…";
+  if (CONFIG.rsvpEndpoint){
+    try { await fetch(CONFIG.rsvpEndpoint, { method: "POST", mode: "no-cors", body: JSON.stringify(payload) }); }
+    catch(err){ btn.disabled = false; btn.textContent = "Отправить"; alert("Не получилось отправить. Попробуйте ещё раз, пожалуйста."); return; }
+  } else {
+    $("#thanksDraft").style.display = "block";
+  }
+  if (payload.attend === "Нет"){
+    $("#thanksTitle").textContent = "Спасибо";
+    $("#thanksText").textContent = "Нам будет вас не хватать. Обнимаем 🤍";
+  }
+  wrap.classList.add("sent");
+  $("#rsvp").scrollIntoView({ behavior: "smooth", block: "start" });
+});
+</script>
+</body>
+</html>
