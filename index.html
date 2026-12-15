@@ -47,7 +47,8 @@
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{background:var(--paper);color:var(--ink);font-family:var(--body);font-weight:300;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  body::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--paper) url(img/silk.webp) center/cover no-repeat;pointer-events:none}
+  body{background:transparent;color:var(--ink);font-family:var(--body);font-weight:300;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
   img,svg{display:block}
   button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   b,strong{font-weight:500}
@@ -214,23 +215,18 @@
   .dc-h{font-family:var(--head);font-weight:400;font-size:24px;letter-spacing:.08em;margin-bottom:8px}
   .looks{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:18px}
   .looks.men{grid-template-columns:repeat(5,1fr);max-width:520px;margin-left:auto;margin-right:auto}
-  .dc-slider{position:relative;margin:22px -6px 0}
-  .dc-track{display:flex;align-items:flex-start;transition:height .45s ease;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:12px;padding:4px 6px 14px}
-  .dc-track::-webkit-scrollbar{display:none}
-  .dc-slide{flex:0 0 100%;scroll-snap-align:center;background:var(--milk);border-radius:20px;padding:22px 14px 18px;box-shadow:0 10px 28px rgba(120,110,80,.09);display:flex;flex-direction:column}
-  .dc-slide .group-photo{margin-top:14px}
-  .palette{display:flex;justify-content:center;gap:10px;margin:18px 0 16px}
-  .palette div{display:flex;flex-direction:column;align-items:center;gap:7px}
-  .palette i{display:block;width:50px;height:50px}
-  .palette span{font-family:'Caveat',cursive;font-size:16px;color:var(--ink-soft)}
-  .dc-hint{font-size:19px;margin-top:14px}
-  .dc-arrow{position:absolute;bottom:-9px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(250,246,236,.92);box-shadow:0 4px 12px rgba(0,0,0,.08);font-size:24px;line-height:1;color:var(--ink);cursor:pointer;transition:opacity .3s}
-  .dc-arrow.prev{left:calc(50% - 92px)}.dc-arrow.next{right:calc(50% - 92px)}
-  .dc-arrow[disabled]{opacity:.25;pointer-events:none}
-  .dc-dots{display:flex;justify-content:center;gap:8px;margin-top:4px}
-  .dc-dots button{width:8px;height:8px;border-radius:50%;border:0;padding:0;background:var(--pink);opacity:.45;transition:all .3s;cursor:pointer}
-  .dc-dots button.on{opacity:1;width:22px;border-radius:4px;background:var(--rose)}
   .group-photo{margin:18px auto 0;max-width:560px}
+  /* дресс-код */
+  .silk{display:flex;justify-content:center;gap:clamp(6px,2.4vw,14px);margin:26px 0 8px}
+  .silk figure{display:flex;flex-direction:column;align-items:center;gap:8px;flex:0 1 64px}
+  .silk img{width:100%;max-width:64px;height:auto;aspect-ratio:1;border-radius:50%;box-shadow:0 6px 14px rgba(110,95,70,.16),inset 0 0 0 1px rgba(0,0,0,.03)}
+  .silk figcaption{font-family:var(--note);font-size:16px;line-height:1;color:var(--ink-soft)}
+  .look-card{margin-top:42px}
+  .look-card .lead{font-size:30px;margin-bottom:4px}
+  .snap{background:#FFFDF8;padding:10px 10px 12px;margin:20px auto 0;max-width:440px;box-shadow:0 14px 30px rgba(90,75,50,.16)}
+  .snap.tilt-l{transform:rotate(-1.6deg)} .snap.tilt-r{transform:rotate(1.4deg)}
+  .snap img{display:block;width:100%;height:auto}
+  .snap figcaption{display:grid;grid-template-columns:repeat(5,1fr);gap:2px;margin-top:9px;font-family:var(--note);font-size:16px;line-height:1.05;color:var(--ink-soft)}
   .group-photo img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 10px 28px rgba(120,110,80,.12)}
   .group-photo figcaption{display:grid;grid-template-columns:repeat(5,1fr);gap:2px;margin-top:8px;font-family:'Caveat',cursive;font-size:17px;line-height:1.05;color:var(--ink-soft)}
   .looks.men{display:flex;flex-wrap:wrap;justify-content:center}
@@ -292,15 +288,26 @@
   footer .draft{display:block;font-family:var(--note);font-size:16px;color:var(--rose);margin-top:8px}
 
   /* ---------- «включили?» (второе видео), только если есть музыка ---------- */
-  #sound{position:fixed;inset:0;z-index:80;background:var(--paper);display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;cursor:pointer;transition:opacity .7s}
+  #sound{position:fixed;inset:0;z-index:80;background:var(--paper) url(img/silk.webp) center/cover;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;transition:opacity .8s}
   #sound.on{display:flex}
   #sound.gone{opacity:0;pointer-events:none}
-  #sound b{font-family:var(--head);font-weight:400;font-size:46px;text-transform:uppercase}
-  #sound span{font-family:var(--script);font-size:24px;color:var(--ink-soft)}
-  #sound svg{width:26px;margin-top:22px;animation:nudge 1.6s ease-in-out infinite}
-  @keyframes nudge{50%{transform:translateY(6px)}}
+  .snd-names{font-family:var(--head);font-size:clamp(30px,9vw,44px);line-height:1.15;text-transform:uppercase;letter-spacing:.04em;max-width:9em}
+  .snd-names i{display:block;font-style:normal;font-family:var(--script);text-transform:none;color:var(--rose);font-size:.9em;margin:4px 0}
+  .snd-date{font-family:var(--head);font-size:20px;letter-spacing:.24em;color:var(--ink-soft);margin-top:16px}
+  .snd-player{display:flex;align-items:center;gap:26px;margin-top:54px}
+  .snd-ic svg{width:22px;height:22px;fill:var(--pencil);opacity:.6}
+  .snd-play{width:74px;height:74px;border-radius:50%;background:rgba(255,253,248,.85);box-shadow:0 10px 26px rgba(120,100,70,.18),inset 0 0 0 1px rgba(207,127,150,.35);display:flex;align-items:center;justify-content:center;animation:pulse 2.4s ease-in-out infinite}
+  .snd-play svg{width:30px;height:30px;fill:var(--rose);margin-left:4px}
+  @keyframes pulse{0%,100%{box-shadow:0 10px 26px rgba(120,100,70,.18),0 0 0 0 rgba(239,195,207,.6),inset 0 0 0 1px rgba(207,127,150,.35)}50%{box-shadow:0 10px 26px rgba(120,100,70,.18),0 0 0 14px rgba(239,195,207,0),inset 0 0 0 1px rgba(207,127,150,.35)}}
+  .snd-cap{font-family:var(--script);font-size:24px;color:var(--ink-soft);margin-top:16px}
+  .snd-mute{margin-top:34px;font-size:14px;letter-spacing:.08em;color:var(--pencil);text-decoration:underline;text-underline-offset:4px}
   .music{position:fixed;right:14px;bottom:14px;z-index:40;width:46px;height:46px;border-radius:50%;background:var(--paper);box-shadow:0 6px 18px rgba(0,0,0,.1);display:none;align-items:center;justify-content:center}
   .music.on{display:flex}
+  .music .eq{display:none;gap:3px;align-items:flex-end;height:18px}
+  .music .eq i{width:3px;background:var(--rose);border-radius:2px;animation:eq 1s ease-in-out infinite}
+  .music .eq i:nth-child(2){animation-delay:-.4s}.music .eq i:nth-child(3){animation-delay:-.7s}
+  .music.playing .eq{display:flex}.music.playing svg{display:none}
+  @keyframes eq{0%,100%{height:5px}50%{height:18px}}
 
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -369,10 +376,16 @@
 </svg>
 
 <!-- «Включили? Ну тогда погнали» — появляется, только если в настройках есть музыка -->
-<div id="sound" role="button" aria-label="Включить музыку и открыть приглашение">
-  <b>Включили?</b>
-  <span>звук, конечно. ну тогда погнали!</span>
-  <svg viewBox="0 0 24 40" fill="none" stroke="#3A3430" stroke-width="1.4" stroke-linecap="round"><path d="M12 2v34M4 28l8 9 8-9"/></svg>
+<div id="sound">
+  <div class="snd-names">Владислав <i>&amp;</i> Александра</div>
+  <div class="snd-date">11 · 06 · 2027</div>
+  <div class="snd-player">
+    <span class="snd-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 6 3 12l8 6zM21 6l-8 6 8 6z"/></svg></span>
+    <button class="snd-play" id="sndPlay" type="button" aria-label="Включить музыку и открыть приглашение"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg></button>
+    <span class="snd-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m13 6 8 6-8 6zM3 6l8 6-8 6z"/></svg></span>
+  </div>
+  <p class="snd-cap">включите музыку</p>
+  <button class="snd-mute" id="sndMute" type="button">открыть без звука</button>
 </div>
 
 <main id="site">
@@ -619,44 +632,34 @@
   </section>
 
   <svg class="orn" viewBox="0 0 300 36" aria-hidden="true"><use href="#orn"/></svg>
-  <!-- ДРЕСС-КОД: слайдер (палитра → девушки → мужчины) -->
-  <section class="reveal">
+  <!-- ДРЕСС-КОД: шёлковые образцы цвета → фото девушек → фото мужчин -->
+  <section class="reveal dress">
     <h2>Дресс-код</h2>
-    <p>Мы будем рады, если вы поддержите атмосферу нашего дня.</p>
-    <div class="dc-slider">
-      <div class="dc-track" id="dcTrack">
-        <div class="dc-slide">
-          <h3 class="dc-h">Наша палитра</h3>
-          <div class="palette">
-            <div><i style="background:#F8F4E9;box-shadow:inset 0 0 0 1px #E4DCCB"></i><span>молочный</span></div>
-            <div><i style="background:#C4D2AE"></i><span>яблочный</span></div>
-            <div><i style="background:#EFC3CF"></i><span>пудровый</span></div>
-            <div><i style="background:#F6E4A0"></i><span>сливочный</span></div>
-            <div><i style="background:#C1D9E9"></i><span>небесный</span></div>
-          </div>
-          <p class="soft">Нежные пастельные оттенки, как летний вечер в яблоневом саду.<br>На следующих слайдах — примеры образов.</p>
-          <p class="note dc-hint">листайте →</p>
-        </div>
-        <div class="dc-slide">
-          <h3 class="dc-h">Для девушек</h3>
-          <p class="soft">Наряд в нежной пастельной палитре: лёгкие платья, юбки и костюмы из струящихся тканей.</p>
-          <figure class="group-photo">
-            <img src="img/dress/girls.jpg" alt="Пять девушек в платьях пастельных оттенков: молочном, яблочном, пудровом, сливочном и небесном" loading="lazy">
-            <figcaption><span>молочный</span><span>яблочный</span><span>пудровый</span><span>сливочный</span><span>небесный</span></figcaption>
-          </figure>
-        </div>
-        <div class="dc-slide">
-          <h3 class="dc-h">Для мужчин</h3>
-          <p class="soft">Классика. А если хочется поддержать нашу палитру, достаточно одного пастельного элемента: рубашки, обуви, платочка, бабочки или галстука.</p>
-          <figure class="group-photo">
-            <img src="img/dress/men.jpg" alt="Пятеро мужчин в классических костюмах, у каждого один пастельный акцент" loading="lazy">
-            <figcaption><span>яблочный галстук</span><span>светлые туфли</span><span>сливочная бабочка</span><span>пудровый платочек</span><span>небесный галстук</span></figcaption>
-          </figure>
-        </div>
-      </div>
-      <button class="dc-arrow prev" type="button" aria-label="Назад">‹</button>
-      <button class="dc-arrow next" type="button" aria-label="Дальше">›</button>
-      <div class="dc-dots" id="dcDots"><button aria-label="Палитра"></button><button aria-label="Девушки"></button><button aria-label="Мужчины"></button></div>
+    <p>Мы будем рады, если вы поддержите атмосферу нашего дня и выберете наряды в&nbsp;нежных пастельных оттенках.</p>
+    <div class="silk">
+      <figure><img src="img/dress/sw-milk.webp" alt="" width="120" height="120"><figcaption>молочный</figcaption></figure>
+      <figure><img src="img/dress/sw-apple.webp" alt="" width="120" height="120"><figcaption>яблочный</figcaption></figure>
+      <figure><img src="img/dress/sw-powder.webp" alt="" width="120" height="120"><figcaption>пудровый</figcaption></figure>
+      <figure><img src="img/dress/sw-cream.webp" alt="" width="120" height="120"><figcaption>сливочный</figcaption></figure>
+      <figure><img src="img/dress/sw-sky.webp" alt="" width="120" height="120"><figcaption>небесный</figcaption></figure>
+    </div>
+
+    <div class="look-card">
+      <p class="lead">для девушек</p>
+      <p class="soft">Лёгкие платья, юбки и костюмы из струящихся тканей в нашей палитре.</p>
+      <figure class="snap tilt-l">
+        <img src="img/dress/girls.jpg" alt="Пять девушек в платьях пастельных оттенков: молочном, яблочном, пудровом, сливочном и небесном" loading="lazy" width="1005" height="1100">
+        <figcaption><span>молочный</span><span>яблочный</span><span>пудровый</span><span>сливочный</span><span>небесный</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="look-card">
+      <p class="lead">для мужчин</p>
+      <p class="soft">Классика. А если хочется поддержать нашу палитру, достаточно одного пастельного элемента: рубашки, обуви, платочка, бабочки или галстука.</p>
+      <figure class="snap tilt-r">
+        <img src="img/dress/men.jpg" alt="Пятеро мужчин в классических костюмах, у каждого один пастельный акцент" loading="lazy" width="1005" height="1100">
+        <figcaption><span>яблочный галстук</span><span>светлые туфли</span><span>сливочная бабочка</span><span>пудровый платочек</span><span>небесный галстук</span></figcaption>
+      </figure>
     </div>
   </section>
 
@@ -859,7 +862,7 @@
 
 <div id="progress" aria-hidden="true"></div>
 <button class="music" id="music" aria-label="Музыка">
-  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3A3430" stroke-width="1.6" stroke-linecap="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3A3430" stroke-width="1.6" stroke-linecap="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
 </button>
 
 <script src="guests.js"></script>
@@ -1015,21 +1018,75 @@ function startIntro(){
   });
 })();
 
-/* «Включили?» и музыка */
+/* ----- Музыка -----
+   Если в CONFIG.music указан mp3, играет он. Иначе — своя музыкальная шкатулка:
+   нежный вальс, сочинённый для сайта, синтезируется прямо в браузере (без файлов). */
+function musicBox(){
+  const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return null;
+  const ctx = new AC(), out = ctx.createGain(); out.gain.value = .55;
+  // мягкая «комната»: свёртка с затухающим шумом
+  const rev = ctx.createConvolver(), len = ctx.sampleRate * 2.6, ir = ctx.createBuffer(2, len, ctx.sampleRate);
+  for (let c = 0; c < 2; c++){ const d = ir.getChannelData(c); for (let i = 0; i < len; i++) d[i] = (Math.random()*2-1) * Math.pow(1 - i/len, 3.2); }
+  rev.buffer = ir;
+  const wet = ctx.createGain(); wet.gain.value = .32; const dry = ctx.createGain(); dry.gain.value = .8;
+  out.connect(dry).connect(ctx.destination); out.connect(rev).connect(wet).connect(ctx.destination);
+  const hz = m => 440 * Math.pow(2, (m - 69) / 12);
+  const tine = (m, t, v, dec) => {                       // один «зубчик» шкатулки
+    [[1,1],[2,.28],[3,.09],[4.2,.05]].forEach(([k, a]) => {
+      const o = ctx.createOscillator(), g = ctx.createGain();
+      o.type = "sine"; o.frequency.value = hz(m) * k;
+      g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v * a, t + .004);
+      g.gain.exponentialRampToValueAtTime(.0001, t + dec / (k > 1 ? k * .8 : 1));
+      o.connect(g).connect(out); o.start(t); o.stop(t + dec + .1);
+    });
+  };
+  // вальс ре мажор: [нота, доли] по тактам + аккорд такта [бас, терция, квинта]
+  const BARS = [
+    [[[69,1],[74,1],[73,1]],[38,62,66]], [[[71,2],[69,1]],[43,59,62]], [[[71,1],[74,1],[78,1]],[47,62,66]], [[[76,3]],[45,61,64]],
+    [[[74,1],[71,1],[74,1]],[43,59,62]], [[[79,2],[78,1]],[40,59,64]], [[[76,1],[73,1],[69,1]],[45,61,64]], [[[74,3]],[38,62,66]],
+    [[[78,1],[76,1],[74,1]],[38,62,66]], [[[73,2],[69,1]],[45,61,64]], [[[71,1],[74,1],[79,1]],[43,59,62]], [[[78,3]],[38,62,66]],
+    [[[79,1],[78,1],[76,1]],[40,59,64]], [[[76,1],[74,1],[73,1]],[45,61,64]], [[[74,1],[73,1],[71,1]],[43,59,62]], [[[74,3]],[38,62,66]]
+  ];
+  const beat = .62; let next = 0, bar = 0, timer = 0, playing = false;
+  const sched = () => {
+    while (next < ctx.currentTime + 1.2){
+      const [mel, ch] = BARS[bar % BARS.length]; let t = next;
+      tine(ch[0] + 12, next, .16, 2.4);                           // бас на раз
+      tine(ch[1] + 12, next + beat, .07, 1.2); tine(ch[2] + 12, next + beat, .06, 1.2);
+      tine(ch[1] + 12, next + 2*beat, .07, 1.2); tine(ch[2] + 12, next + 2*beat, .06, 1.2);
+      mel.forEach(([m, d]) => { tine(m + 12, t, .24, 2); t += d * beat; });
+      next += 3 * beat; bar++;
+    }
+  };
+  return {
+    get paused(){ return !playing; },
+    play(){ if (playing) return Promise.resolve(); playing = true; ctx.resume(); if (next < ctx.currentTime) next = ctx.currentTime + .08; sched(); timer = setInterval(sched, 300); out.gain.setTargetAtTime(.55, ctx.currentTime, .3); return Promise.resolve(); },
+    pause(){ playing = false; clearInterval(timer); out.gain.setTargetAtTime(0, ctx.currentTime, .25); setTimeout(() => { if (!playing){ ctx.suspend(); next = 0; } }, 900); }
+  };
+}
 let audio = null;
+const musicBtn = $("#music");
 function startMusic(){
-  if (!CONFIG.music || audio) return;
-  audio = new Audio(CONFIG.music); audio.loop = true; audio.volume = .5;
-  audio.play().catch(()=>{}); $("#music").classList.add("on");
+  if (audio) return;
+  if (CONFIG.music){ audio = new Audio(CONFIG.music); audio.loop = true; audio.volume = .5; }
+  else audio = musicBox();
+  if (!audio) return;
+  audio.play().catch(()=>{}); musicBtn.classList.add("on", "playing");
 }
 const sound = $("#sound");
-if (CONFIG.music && location.hash !== "#site"){
+const openSite = withMusic => { if (withMusic) startMusic(); else musicBtn.classList.add("on"); sound.classList.add("gone"); setTimeout(() => sound.remove(), 900); startIntro(); };
+if (location.hash !== "#site"){
   sound.classList.add("on");
-  sound.addEventListener("click", () => { startMusic(); sound.classList.add("gone"); setTimeout(() => sound.remove(), 800); startIntro(); });
+  $("#sndPlay").addEventListener("click", () => openSite(true));
+  $("#sndMute").addEventListener("click", () => openSite(false));
 } else {
-  sound.remove(); startIntro();
+  sound.remove(); musicBtn.classList.add("on"); startIntro();
 }
-$("#music").addEventListener("click", () => { if (!audio) return; audio.paused ? audio.play() : audio.pause(); });
+musicBtn.addEventListener("click", () => {
+  if (!audio){ startMusic(); return; }
+  if (audio.paused){ audio.play(); musicBtn.classList.add("playing"); } else { audio.pause(); musicBtn.classList.remove("playing"); }
+});
+document.addEventListener("visibilitychange", () => { if (document.hidden && audio && !audio.paused){ audio.pause(); musicBtn.classList.remove("playing"); } });
 
 /* ----- Появление блоков при прокрутке ----- */
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .12 });
@@ -1050,22 +1107,6 @@ tick(); setInterval(tick, 1000);
 $("#map2gis").href = "https://2gis.kz/almaty/search/" + encodeURIComponent("Tabi Village");
 $("#mapGoogle").href = CONFIG.googleMaps || ("https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("Tabi Village Almaty"));
 $("#mapYandex").href = "https://yandex.kz/maps/?text=" + encodeURIComponent("Tabi Village Алматинская область");
-
-/* ----- Дресс-код: слайдер ----- */
-(() => {
-  const tr = $("#dcTrack"); if (!tr) return;
-  const box = tr.parentElement, dots = [...box.querySelectorAll(".dc-dots button")];
-  const prev = box.querySelector(".prev"), next = box.querySelector(".next");
-  const n = tr.children.length, idx = () => Math.round(tr.scrollLeft / (tr.children[0].offsetWidth + 12));
-  const go = i => tr.scrollTo({ left: tr.children[Math.max(0, Math.min(n - 1, i))].offsetLeft - tr.offsetLeft - 6 });
-  const fit = i => { tr.style.height = (tr.children[i].offsetHeight + 18) + "px"; };
-  const upd = () => { const i = idx(); fit(i); dots.forEach((d, k) => d.classList.toggle("on", k === i)); prev.disabled = i === 0; next.disabled = i === n - 1; };
-  dots.forEach((d, k) => d.onclick = () => go(k));
-  prev.onclick = () => go(idx() - 1); next.onclick = () => go(idx() + 1);
-  tr.addEventListener("scroll", () => requestAnimationFrame(upd), { passive: true });
-  addEventListener("resize", upd); tr.querySelectorAll("img").forEach(im => im.addEventListener("load", upd));
-  upd();
-})();
 
 /* ----- Добавить в календарь (время пока ориентировочное: 16:00–23:00 по Алматы, UTC+5) ----- */
 (() => {
