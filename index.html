@@ -23,6 +23,8 @@
 <meta property="og:description" content="Приглашаем вас на нашу свадьбу 11 июня 2027 года">
 <meta property="og:image" content="https://alexandravladislove.cz/img/couple.jpg">
 <meta property="og:locale" content="ru_RU">
+<meta name="color-scheme" content="light only">
+<link rel="preload" as="image" href="img/lilo-run-strip.webp" type="image/webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Forum&family=Jost:wght@300;400;500&family=Marck+Script&family=Caveat:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
@@ -121,6 +123,22 @@
 
   /* рваный край (из второго видео) */
   .tear{display:block;width:100%;height:22px}
+  /* орнамент: две ласточки и казахский завиток «қошқар мүйіз» */
+  .orn{display:block;width:min(76%,300px);aspect-ratio:300/36;height:auto;margin:6px auto -24px;overflow:visible}
+  /* яблоневые веточки */
+  .br{position:absolute;pointer-events:none;overflow:visible;filter:drop-shadow(0 4px 6px rgba(80,90,50,.12))}
+  .br-pol{width:130px;left:-58px;top:-30px;transform:rotate(-14deg);z-index:2}
+  .polaroid{position:relative}
+  .cal{position:relative}
+  .br-cal{width:116px;right:-16px;top:-44px;transform:scaleX(-1) rotate(-6deg)}
+  .br-place{width:110px;right:4px;top:96px;transform:scaleX(-1) rotate(10deg);opacity:.95}
+  .final .swallows{display:block;width:200px;margin:0 auto -6px;overflow:visible}
+  .final .swallows use{animation:glide 6s ease-in-out infinite}
+  .final .swallows use+use{animation-delay:-2.5s}
+  @keyframes glide{0%,100%{translate:0 0}50%{translate:4px -5px}}
+  .addcal{margin-top:16px}
+  #progress{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--pink),var(--rose));z-index:60;pointer-events:none;border-radius:0 2px 2px 0}
+  @media (prefers-reduced-motion:reduce){.final .swallows use{animation:none}}
   .tear{fill:var(--apple-soft)}
   .tear.down{transform:scaleY(-1)}
   .band{background:var(--apple-soft)}
@@ -146,8 +164,8 @@
   .story{text-align:left;position:relative;margin-top:8px;padding-left:30px}
   .story::before{content:"";position:absolute;left:8px;top:8px;bottom:8px;width:1px;background:var(--pencil);opacity:.5}
   .st{position:relative;margin-bottom:26px}
-  .st::before{content:"";position:absolute;left:-26px;top:9px;width:9px;height:9px;border-radius:50%;background:var(--paper);border:1px solid var(--ink)}
-  .st.key::before{background:var(--pink-d);border-color:var(--pink-d)}
+  .st::before{content:"";position:absolute;left:-31px;top:2px;width:19px;height:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-12 -16 24 28'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.38' cy='.32' r='.75'%3E%3Cstop offset='0' stop-color='%23E9F0D2'/%3E%3Cstop offset='.55' stop-color='%23C4D2AE'/%3E%3Cstop offset='1' stop-color='%239DB37F'/%3E%3C/radialGradient%3E%3C/defs%3E%3Cpath d='M0-6.5C3.5-10 11-9 11-.5 11 7.5 5.5 11.5 0 10-5.5 11.5-11 7.5-11-.5-11-9-3.5-10 0-6.5Z' fill='url(%23g)'/%3E%3Cpath d='M0-6C.2-9 1.2-11.6 3-13.4' fill='none' stroke='%237A6A55' stroke-width='1.4' stroke-linecap='round'/%3E%3Cpath d='M2-9.5C5-13 9-12.5 10-11 7-9 4-9 2-9.5Z' fill='%238FA673'/%3E%3C/svg%3E") center/contain no-repeat}
+  .st.key::before{left:-32px;top:2px;width:22px;height:22px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-8 -8 16 16'%3E%3Cg fill='%23F6CBD6' stroke='%23E2A6B7' stroke-width='.5'%3E%3Cellipse cy='-4' rx='3' ry='4'/%3E%3Cellipse cy='-4' rx='3' ry='4' transform='rotate(72)'/%3E%3Cellipse cy='-4' rx='3' ry='4' transform='rotate(144)'/%3E%3Cellipse cy='-4' rx='3' ry='4' transform='rotate(216)'/%3E%3Cellipse cy='-4' rx='3' ry='4' transform='rotate(288)'/%3E%3C/g%3E%3Ccircle r='1.8' fill='%23F6E4A0'/%3E%3C/svg%3E")}
   .st h3{font-family:var(--head);font-weight:400;font-size:21px;text-transform:uppercase;letter-spacing:.03em;line-height:1.2}
 
   /* ---------- когда: полоска с датой (второе видео) ---------- */
@@ -291,6 +309,56 @@
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
+<radialGradient id="gApple" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#E9F0D2"/><stop offset=".55" stop-color="#C4D2AE"/><stop offset="1" stop-color="#9DB37F"/></radialGradient>
+ <radialGradient id="gBlush" cx=".75" cy=".35" r=".5"><stop offset="0" stop-color="#EFC3CF" stop-opacity=".75"/><stop offset="1" stop-color="#EFC3CF" stop-opacity="0"/></radialGradient>
+ <linearGradient id="gLeaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B7C99A"/><stop offset="1" stop-color="#7F9763"/></linearGradient>
+ <symbol id="swallow" viewBox="0 0 64 40" overflow="visible">
+  <path d="M62 15.6 57.2 14.6C55 12.6 51.5 12 48.6 13.4 44 9.2 37.6 4.6 29.6 2.4 24.4 1 18.6 1.2 13.6 2.6 22 5 30.4 9.8 36.6 15.6L28.4 16.8 14 13.4 1.4 7.2 9.6 17.6.8 27.6 14.6 21.2 28.8 20.4C26.4 25.4 21.4 30.6 15 34.4 22.6 34.8 30.4 31.6 37 26.2L48.2 21.6C51.4 22.8 55.2 22 57.4 19.4Z"/>
+  <circle cx="54.6" cy="15.8" r=".9" fill="#FAF6EC"/>
+ </symbol>
+ <symbol id="horn" viewBox="-16 -12 32 24" overflow="visible">
+  <g fill="none" stroke-linecap="round" stroke-width="1.2">
+   <path d="M0 0C0-4 3-7.4 7-7.4 11-7.4 13.4-4.2 11.8-1.8 10.4.2 7.4-.6 7.8-3.2M0 0C0-4-3-7.4-7-7.4-11-7.4-13.4-4.2-11.8-1.8-10.4.2-7.4-.6-7.8-3.2"/>
+   <path d="M0 0C0 4 3 7.4 7 7.4 11 7.4 13.4 4.2 11.8 1.8 10.4-.2 7.4.6 7.8 3.2M0 0C0 4-3 7.4-7 7.4-11 7.4-13.4 4.2-11.8 1.8-10.4-.2-7.4.6-7.8 3.2"/>
+  </g>
+  <path d="M0-2.6 2.2 0 0 2.6-2.2 0Z" fill="#CF7F96" stroke="none"/>
+ </symbol>
+ <symbol id="apple" viewBox="-12 -16 24 28" overflow="visible">
+  <path d="M0-6.5C3.5-10 11-9 11-.5 11 7.5 5.5 11.5 0 10 -5.5 11.5-11 7.5-11-.5-11-9-3.5-10 0-6.5Z" fill="url(#gApple)"/>
+  <path d="M0-6.5C3.5-10 11-9 11-.5 11 7.5 5.5 11.5 0 10 -5.5 11.5-11 7.5-11-.5-11-9-3.5-10 0-6.5Z" fill="url(#gBlush)"/>
+  <ellipse cx="-4.6" cy="-3" rx="2.2" ry="3.4" fill="#fff" opacity=".45" transform="rotate(20 -4.6 -3)"/>
+  <path d="M0-6C.2-9 1.2-11.6 3-13.4" fill="none" stroke="#7A6A55" stroke-width="1.2" stroke-linecap="round"/>
+ </symbol>
+ <symbol id="leaf" viewBox="0 -6 18 12" overflow="visible">
+  <path d="M0 0C4-5.4 12.5-5.6 18 0 12.5 5.6 4 5.4 0 0Z" fill="url(#gLeaf)"/>
+  <path d="M1.5 0H15" stroke="#E6EDD7" stroke-width=".6" opacity=".8"/>
+ </symbol>
+ <symbol id="blossom" viewBox="-8 -8 16 16" overflow="visible">
+  <g fill="#FBE3E9" stroke="#EFC3CF" stroke-width=".5">
+   <ellipse cx="0" cy="-4" rx="3" ry="4"/><ellipse cx="0" cy="-4" rx="3" ry="4" transform="rotate(72)"/><ellipse cx="0" cy="-4" rx="3" ry="4" transform="rotate(144)"/><ellipse cx="0" cy="-4" rx="3" ry="4" transform="rotate(216)"/><ellipse cx="0" cy="-4" rx="3" ry="4" transform="rotate(288)"/>
+  </g>
+  <circle r="1.7" fill="#F6E4A0"/>
+ </symbol>
+ <symbol id="branch" viewBox="0 0 150 90" overflow="visible">
+  <path d="M2 14C30 16 58 24 82 38 102 50 122 54 146 50" fill="none" stroke="#8E7C66" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M60 27C66 18 70 12 78 8M98 47C100 58 104 64 110 68" fill="none" stroke="#8E7C66" stroke-width="1.4" stroke-linecap="round"/>
+  <use href="#leaf" x="20" y="10" width="22" height="14" transform="rotate(-25 20 16)"/>
+  <use href="#leaf" x="40" y="22" width="24" height="15" transform="rotate(35 40 28)"/>
+  <use href="#leaf" x="76" y="2" width="20" height="13" transform="rotate(-40 76 8)"/>
+  <use href="#leaf" x="118" y="40" width="24" height="15" transform="rotate(-15 118 46)"/>
+  <use href="#leaf" x="104" y="54" width="20" height="13" transform="rotate(60 104 60)"/>
+  <use href="#apple" x="56" y="30" width="30" height="35"/>
+  <use href="#apple" x="98" y="62" width="25" height="29" transform="rotate(-10 110 76)"/>
+  <use href="#blossom" x="128" y="38" width="16" height="16"/>
+  <use href="#blossom" x="4" y="2" width="12" height="12"/>
+ </symbol>
+ <symbol id="orn" viewBox="0 0 300 36" overflow="visible">
+  <path d="M8 18H96M204 18H292" stroke="#CF7F96" stroke-width=".7" opacity=".55"/>
+  <circle cx="4" cy="18" r="1.6" fill="#CF7F96" opacity=".55"/><circle cx="296" cy="18" r="1.6" fill="#CF7F96" opacity=".55"/>
+  <use href="#swallow" x="100" y="8" width="34" height="21" fill="#CF7F96"/>
+  <use href="#swallow" x="-200" y="8" width="34" height="21" fill="#CF7F96" transform="scale(-1 1)"/>
+  <use href="#horn" x="136" y="7" width="28" height="22" stroke="#8FA673"/>
+ </symbol>
     <symbol id="heart" viewBox="0 0 42 40">
       <path d="M21 37C9 28 2 21 2 12.5C2 6.5 6.8 2 12.4 2C16 2 19.2 4 21 7C22.8 4 26 2 29.6 2C35.2 2 40 6.5 40 12.5C40 21 33 28 21 37Z"/>
     </symbol>
@@ -336,10 +404,11 @@
         <rect x="104" y="209" width="182" height="242" fill="none" stroke="#D9A3B3" stroke-opacity=".9" stroke-width=".8"/>
         <rect x="108" y="213" width="174" height="234" fill="none" stroke="#D9A3B3" stroke-opacity=".55" stroke-width=".5"/>
         <text x="195" y="240" text-anchor="middle" font-size="8.5" letter-spacing="2.6" fill="#6E655E">СОХРАНИТЕ ДАТУ</text>
+        <use href="#branch" x="40" y="150" width="140" height="84" transform="rotate(-4 110 192)"/>
         <text x="195" y="292" text-anchor="middle" font-size="21" letter-spacing="1.2" fill="#3A3430">ВЛАДИСЛАВ</text>
         <text x="195" y="318" text-anchor="middle" font-size="22" fill="#CF7F96" style="font-family:'Marck Script',cursive">&amp;</text>
         <text x="195" y="346" text-anchor="middle" font-size="21" letter-spacing="1.2" fill="#3A3430">АЛЕКСАНДРА</text>
-        <line x1="172" y1="362" x2="218" y2="362" stroke="#D9A3B3" stroke-width=".7"/>
+        <path d="M156 364H176M214 364H234" stroke="#D9A3B3" stroke-width=".7"/><use href="#swallow" x="177" y="352" width="36" height="22" fill="#CF7F96" transform="rotate(-10 195 363)"/>
         <text x="195" y="386" text-anchor="middle" font-size="16" letter-spacing="2" fill="#3A3430">11 · 06 · 27</text>
         <text x="195" y="404" text-anchor="middle" font-size="8.5" letter-spacing="3" fill="#6E655E">АЛМАТЫ</text>
 
@@ -362,7 +431,7 @@
           <ellipse cx="80" cy="100" rx="50" ry="3.6" fill="#3A3430" opacity=".1"/>
           <!-- раскадровка шага: 12 кадров в одну полосу -->
           <svg id="runSprite" x="8" y="-25.1" width="145.8" height="147" viewBox="2 0 353 356" overflow="hidden">
-            <image href="img/lilo-run-strip.png" width="4284" height="356"/>
+            <image href="img/lilo-run-strip.webp" width="4284" height="356"/>
           </svg>
         </g>
       </g>
@@ -395,13 +464,13 @@
               <!-- хвостик виляет -->
               <g>
                 <animateTransform attributeName="transform" type="rotate" values="0 22 106;10 22 106;-4 22 106;9 22 106;0 22 106;0 22 106" keyTimes="0;.08;.16;.24;.32;1" dur="4.6s" repeatCount="indefinite"/>
-                <image href="img/lilo-sit.png" x="-44.5" y="-8.4" width="207.4" height="138.2" mask="url(#mTail)"/>
+                <image href="img/lilo-sit.webp" x="-44.5" y="-8.4" width="207.4" height="138.2" mask="url(#mTail)"/>
               </g>
-              <image href="img/lilo-sit.png" x="-44.5" y="-8.4" width="207.4" height="138.2" mask="url(#mBody)"/>
+              <image href="img/lilo-sit.webp" x="-44.5" y="-8.4" width="207.4" height="138.2" mask="url(#mBody)"/>
               <!-- голова: наклоняет и смотрит -->
               <g>
                 <animateTransform attributeName="transform" type="rotate" values="0 64.7 47;0 64.7 47;-6 64.7 47;-6 64.7 47;0 64.7 47;0 64.7 47;4 64.7 47;4 64.7 47;0 64.7 47" keyTimes="0;.18;.26;.42;.5;.68;.74;.86;1" dur="7s" calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1" repeatCount="indefinite"/>
-                <image href="img/lilo-sit.png" x="-44.5" y="-8.4" width="207.4" height="138.2" mask="url(#mHead)"/>
+                <image href="img/lilo-sit.webp" x="-44.5" y="-8.4" width="207.4" height="138.2" mask="url(#mHead)"/>
                 <!-- моргает -->
                 <defs><radialGradient id="lidG" cx=".5" cy=".3" r=".7"><stop offset="0" stop-color="#A9592C"/><stop offset="1" stop-color="#7A3A1B"/></radialGradient></defs>
                 <g fill="url(#lidG)">
@@ -471,11 +540,12 @@
       <div class="greeting" id="greeting">Дорогие наши!</div>
       <p>Время пролетело незаметно, и 11 июня мы станем семьёй. Нам очень хочется провести этот вечер так, как мы любим больше всего: за&nbsp;большим столом, среди самых родных и&nbsp;близких людей.</p>
       <p>Приглашаем вас на нашу свадьбу в&nbsp;Алматы, в&nbsp;городе яблок и&nbsp;гор, где всё началось по-настоящему.</p>
-      <div class="polaroid"><div class="ph" id="couplePhoto">здесь будет наше фото</div><div class="cap">мы 🤍</div></div>
+      <div class="polaroid"><svg class="br br-pol" viewBox="0 0 150 90" aria-hidden="true"><use href="#branch"/></svg><div class="ph" id="couplePhoto">здесь будет наше фото</div><div class="cap">мы 🤍</div></div>
     </section>
   </div>
   <svg class="tear down" aria-hidden="true"><use href="#tearTop"/></svg>
 
+  <svg class="orn" viewBox="0 0 300 36" aria-hidden="true"><use href="#orn"/></svg>
   <!-- ИСТОРИЯ -->
   <section class="reveal">
     <h2>Наша история</h2>
@@ -494,10 +564,15 @@
     <h2>Когда?</h2>
     <p class="soft">Давайте отметим эту дату в календарях, чтобы точно не забыть</p>
     <div class="cal" aria-label="11 июня 2027, пятница">
+      <svg class="br br-cal" viewBox="0 0 150 90" aria-hidden="true"><use href="#branch"/></svg>
       <div class="cal-title">Июнь 2027</div>
       <div class="cal-grid" id="cal"></div>
     </div>
     <p class="note" style="margin-top:8px;font-size:19px">пятница, вечер ✶</p>
+    <div class="btns addcal">
+      <a class="btn" id="gcal" target="_blank" rel="noopener">Добавить в Google Календарь</a>
+      <a class="btn" id="ical" download="svadba-vladislav-aleksandra.ics">Добавить в календарь iPhone</a>
+    </div>
     <p class="lead" style="font-size:26px;margin-top:34px">до нашего вечера</p>
     <div class="countdown" id="count">
       <div><b id="cd-d">—</b><span>дней</span></div><i>:</i>
@@ -507,6 +582,7 @@
     </div>
   </section>
 
+  <svg class="orn" viewBox="0 0 300 36" aria-hidden="true"><use href="#orn"/></svg>
   <!-- ПРОГРАММА -->
   <section class="reveal">
     <h2>Программа</h2>
@@ -530,6 +606,7 @@
       <path class="lt" d="M118 80h64M136 80V66L150 58L164 66V80M146 80v-8h8v8"/>
       <path class="lt" d="M20 84C80 80 220 80 280 84"/>
     </svg>
+    <svg class="br br-place" viewBox="0 0 150 90" aria-hidden="true"><use href="#branch"/></svg>
     <h3>Tabi Village</h3>
     <p class="soft">Алматинская область, Казахстан</p>
     <div class="btns">
@@ -544,6 +621,7 @@
     </div>
   </section>
 
+  <svg class="orn" viewBox="0 0 300 36" aria-hidden="true"><use href="#orn"/></svg>
   <!-- ДРЕСС-КОД: слайдер (палитра → девушки → мужчины) -->
   <section class="reveal">
     <h2>Дресс-код</h2>
@@ -585,6 +663,7 @@
     </div>
   </section>
 
+  <svg class="orn" viewBox="0 0 300 36" aria-hidden="true"><use href="#orn"/></svg>
   <!-- ДЕТАЛИ -->
   <section class="reveal">
     <h2>Детали</h2>
@@ -753,6 +832,7 @@
     <p id="contact" style="margin-top:8px"></p>
   </section>
 
+  <svg class="orn" viewBox="0 0 300 36" aria-hidden="true"><use href="#orn"/></svg>
   <!-- ФИНАЛ -->
   <section class="final reveal">
     <svg viewBox="0 0 200 150" class="sketch" style="width:190px;margin:0 auto 10px" aria-hidden="true">
@@ -761,6 +841,11 @@
       <ellipse cx="122" cy="100" rx="40" ry="38"/><ellipse class="lt" cx="122" cy="100" rx="34" ry="32"/>
       <path d="M68 52L80 38L92 52L80 60Z"/><path class="lt" d="M68 52H92M74 45L80 52L86 45M80 38V60"/>
       <path class="lt" d="M80 30v-8M68 34l-5-6M92 34l5-6"/>
+    </svg>
+    <svg class="swallows" viewBox="0 0 220 70" aria-hidden="true">
+      <use href="#swallow" x="20" y="26" width="46" height="29" fill="#CF7F96" transform="rotate(-12 43 40)"/>
+      <use href="#swallow" x="150" y="8" width="38" height="24" fill="#E2A6B7" transform="rotate(-20 169 20)"/>
+      <path d="M70 46C100 40 120 30 146 22" fill="none" stroke="#CF7F96" stroke-width=".8" stroke-dasharray="2 4" opacity=".6"/>
     </svg>
     <h2>Ждём вас!</h2>
     <p class="date">11.06.2027</p>
@@ -775,6 +860,7 @@
   </footer>
 </main>
 
+<div id="progress" aria-hidden="true"></div>
 <button class="music" id="music" aria-label="Музыка">
   <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3A3430" stroke-width="1.6" stroke-linecap="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>
 </button>
@@ -984,75 +1070,34 @@ $("#mapYandex").href = "https://yandex.kz/maps/?text=" + encodeURIComponent("Tab
   upd();
 })();
 
-/* ----- Дресс-код: примеры образов ----- */
+/* ----- Добавить в календарь (время пока ориентировочное: 16:00–23:00 по Алматы, UTC+5) ----- */
 (() => {
-  const SK = "#F1D5C2", SKD = "#D9B39C", LN = "#8E857C";
-  const W = [
-    { c:"#EFC3CF", d:"#E2A6B7", hair:"#6B4A35", style:"slip",   t:"пудровое миди", photo:"img/dress/w-pink.jpg" },
-    { c:"#C1D9E9", d:"#A5C3D8", hair:"#C9A06A", style:"aline",  t:"небесное в пол", photo:"img/dress/w-blue.jpg" },
-    { c:"#C4D2AE", d:"#A9BC8E", hair:"#3E2C22", style:"wrap",   t:"яблочное на запáх", photo:"img/dress/w-green.jpg" },
-    { c:"#F6E4A0", d:"#E6CF7E", hair:"#8A5A3B", style:"column", t:"сливочное лёгкое", photo:"img/dress/w-yellow.jpg" },
-  ];
-  const M = [
-    { suit:"#3F4A5C", acc:"#EFC3CF", hair:"#3E2C22", a:"shirt",  t:"рубашка", photo:"img/dress/m-shirt.jpg" },
-    { suit:"#8C9096", acc:"#F6E4A0", hair:"#6B4A35", a:"shoes",  t:"обувь", photo:"img/dress/m-shoes.jpg" },
-    { suit:"#CDBFA6", acc:"#C1D9E9", hair:"#2F2520", a:"square", t:"платочек", photo:"img/dress/m-square.jpg" },
-    { suit:"#3F4A5C", acc:"#C4D2AE", hair:"#8A5A3B", a:"bow",    t:"бабочка", photo:"img/dress/m-bow.jpg" },
-    { suit:"#5C5F66", acc:"#EFC3CF", hair:"#3E2C22", a:"tie",    t:"галстук", photo:"img/dress/m-tie.jpg" },
-  ];
-  const dress = {
-    slip:  (c,d) => `<path d="M47 50Q60 46 73 50L72 90Q80 140 84 186L36 186Q40 140 48 90Z" fill="${c}"/><path d="M48 90Q60 94 72 90" stroke="${d}" fill="none"/><path d="M50 51L49 40M70 51L71 40" stroke="${d}" stroke-width="1.4"/><path d="M52 120Q54 160 50 184M66 118Q68 156 72 184" stroke="${d}" fill="none" opacity=".7"/>`,
-    aline: (c,d) => `<path d="M45 50Q60 58 75 50L74 90L100 196Q60 206 20 196L46 90Z" fill="${c}"/><ellipse cx="44" cy="54" rx="8" ry="7" fill="${c}" stroke="${d}"/><ellipse cx="76" cy="54" rx="8" ry="7" fill="${c}" stroke="${d}"/><path d="M46 90Q60 95 74 90" stroke="${d}" fill="none" stroke-width="2"/><path d="M52 100L40 194M60 100V200M68 100L80 194" stroke="${d}" fill="none" opacity=".6"/>`,
-    wrap:  (c,d) => `<path d="M43 48L55 47L60 72L65 47L77 48L75 90Q86 140 90 174Q60 184 30 174Q34 140 45 90Z" fill="${c}"/><path d="M30 174Q36 184 42 176Q48 186 54 178Q60 188 66 178Q72 186 78 176Q84 184 90 174" fill="${c}" stroke="${d}"/><path d="M45 90Q60 96 75 90M72 92Q76 104 70 116" stroke="${d}" fill="none" stroke-width="1.6"/><path d="M55 47L60 72L65 47" stroke="${d}" fill="none"/>`,
-    column:(c,d) => `<path d="M45 58L76 45L74 90Q77 150 73 214L47 214Q43 150 46 90Z" fill="${c}"/><path d="M76 45Q70 52 66 60" stroke="${d}" fill="none" stroke-width="1.6"/><path d="M46 90Q60 94 74 90M66 150L68 214" stroke="${d}" fill="none" opacity=".8"/>`,
-  };
-  const woman = w => {
-    const long = w.style === "column", hem = {slip:186, aline:198, wrap:180, column:214}[w.style];
-    return `<svg viewBox="0 0 120 240" aria-hidden="true">
-      <ellipse cx="60" cy="230" rx="30" ry="4" fill="#3A3430" opacity=".07"/>
-      ${long ? "" : `<path d="M54 ${hem-4}V224M66 ${hem-4}V224" stroke="${SK}" stroke-width="5.5" stroke-linecap="round"/>`}
-      <path d="M48 227h9M63 227h9" stroke="${w.d}" stroke-width="4" stroke-linecap="round"/>
-      <path d="M57 32h6v18h-6z" fill="${SK}"/>
-      <path d="M44 ${w.style==="column"?60:52}Q38 86 36 118M76 52Q82 86 84 118" stroke="${SK}" stroke-width="5" fill="none" stroke-linecap="round"/>
-      ${dress[w.style](w.c, w.d)}
-      <path d="M40 18Q42 2 60 3Q78 2 80 18Q82 34 78 46Q74 30 72 22Q60 26 48 22Q46 30 42 46Q38 34 40 18Z" fill="${w.hair}"/>
-      <ellipse cx="60" cy="22" rx="10.5" ry="12.5" fill="${SK}"/>
-      <path d="M49 18Q55 8 70 13Q66 9 60 9Q50 10 49 18Z" fill="${w.hair}"/>
-      <path d="M56 28Q60 30 64 28" stroke="${SKD}" fill="none" stroke-width="1"/>
-    </svg><span>${w.t}</span>`;
-  };
-  const man = m => {
-    const acc = {
-      tie:    `<path d="M58.5 48h3l1.5 26-3 6-3-6z" fill="${m.acc}"/>`,
-      square: `<path d="M57.5 48h5l1 22-3.5 5-3.5-5z" fill="#B9B4AE"/><path d="M68 62l8-3 1 6-9 1z" fill="${m.acc}"/>`,
-      bow:    `<path d="M60 50l-7-4v8zM60 50l7-4v8z" fill="${m.acc}"/><circle cx="60" cy="50" r="1.8" fill="${m.acc}"/>`,
-      shirt:  `<path d="M52 45L60 82L68 45Z" fill="${m.acc}"/><path d="M52 45L57 52L60 48L63 52L68 45" fill="${m.acc}" stroke="#000" stroke-opacity=".15"/>`,
-      shoes:  `<path d="M58.5 48h3l1.5 26-3 6-3-6z" fill="#B9B4AE"/>`,
-    }[m.a];
-    const shoe = m.a === "shoes" ? m.acc : "#2E2824";
-    return `<svg viewBox="0 0 120 240" aria-hidden="true">
-      <ellipse cx="60" cy="230" rx="30" ry="4" fill="#3A3430" opacity=".07"/>
-      <path d="M45 120L47 224H58L60 132L62 224H73L75 120Z" fill="${m.suit}"/><path d="M60 132V222" stroke="#000" opacity=".12"/>
-      <path d="M44 226h14M62 226h14" stroke="${shoe}" stroke-width="${m.a === "shoes" ? 6.5 : 5}" stroke-linecap="round"/>
-      <path d="M57 32h6v16h-6z" fill="${SK}"/>
-      <path d="M40 56Q36 90 37 124M80 56Q84 90 83 124" stroke="${m.suit}" stroke-width="10" fill="none" stroke-linecap="round"/>
-      <circle cx="37" cy="128" r="4" fill="${SK}"/><circle cx="83" cy="128" r="4" fill="${SK}"/>
-      <path d="M38 50Q60 42 82 50L84 128Q60 134 36 128Z" fill="${m.suit}"/>
-      <path d="M52 45L60 82L68 45Z" fill="#FBF9F4"/>
-      <path d="M52 45L55 70L60 82M68 45L65 70L60 82" stroke="#000" stroke-opacity=".22" fill="none"/>
-      <circle cx="60" cy="96" r="1.4" fill="#000" opacity=".25"/><circle cx="60" cy="108" r="1.4" fill="#000" opacity=".25"/>
-      ${acc}
-      <ellipse cx="60" cy="22" rx="10.5" ry="12.5" fill="${SK}"/>
-      <path d="M49 20Q48 6 60 6Q73 6 71 20Q69 12 60 12Q52 12 49 20Z" fill="${m.hair}"/>
-      <path d="M56 28Q60 30 64 28" stroke="${SKD}" fill="none" stroke-width="1"/>
-    </svg><span>${m.t}</span>`;
-  };
-  // если у образа указано фото (img/dress/...), показываем его вместо рисунка
-  const card = (x, f) => x.photo
-    ? `<div class="look ph"><img src="${x.photo}" alt="${x.t}" loading="lazy"><span>${x.t}</span></div>`
-    : `<div class="look">${f(x)}</div>`;
-  const put = (id, arr, f) => { const el = $(id); if (el) el.innerHTML = arr.map(x => card(x, f)).join(""); };
-  put("#looksW", W, woman); put("#looksM", M, man);
+  const title = "Свадьба Владислава и Александры";
+  const loc = "Tabi Village, Алматинская область";
+  const url = location.origin + location.pathname + location.search;
+  const det = "Ждём вас! Приглашение и подробности: " + url;
+  const g = $("#gcal"), i = $("#ical"); if (!g || !i) return;
+  g.href = "https://calendar.google.com/calendar/render?action=TEMPLATE"
+    + "&text=" + encodeURIComponent(title)
+    + "&dates=20270611T110000Z/20270611T180000Z"
+    + "&location=" + encodeURIComponent(loc)
+    + "&details=" + encodeURIComponent(det);
+  const ics = ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//alexandravladislove//RU","BEGIN:VEVENT",
+    "UID:wedding-20270611@alexandravladislove.cz","DTSTAMP:20261215T000000Z",
+    "DTSTART:20270611T110000Z","DTEND:20270611T180000Z",
+    "SUMMARY:" + title, "LOCATION:" + loc.replace(/,/g,"\\,"), "DESCRIPTION:" + det.replace(/,/g,"\\,"),
+    "BEGIN:VALARM","TRIGGER:-P1D","ACTION:DISPLAY","DESCRIPTION:" + title,"END:VALARM",
+    "END:VEVENT","END:VCALENDAR"].join("\r\n");
+  i.href = "data:text/calendar;charset=utf-8," + encodeURIComponent(ics);
+})();
+
+/* ----- Ленточка прогресса сверху ----- */
+(() => {
+  const bar = $("#progress"); if (!bar) return;
+  let raf = 0;
+  const upd = () => { raf = 0; const h = document.documentElement.scrollHeight - innerHeight; bar.style.transform = "scaleX(" + (h > 0 ? Math.min(1, scrollY / h) : 0) + ")"; };
+  addEventListener("scroll", () => { if (!raf) raf = requestAnimationFrame(upd); }, { passive: true });
+  upd();
 })();
 
 /* ----- Календарь: июнь 2027, 11-е сердечком ----- */
