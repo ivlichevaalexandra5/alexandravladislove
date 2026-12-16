@@ -27,7 +27,7 @@
 <link rel="preload" as="image" href="img/lilo-run-strip.webp" type="image/webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Forum&family=Jost:wght@300;400;500&family=Marck+Script&family=Caveat:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Forum&family=Jost:wght@300;400;500&family=Marck+Script&family=Great+Vibes&family=Caveat:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
 <style>
   :root{
     --milk:#F8F4E9; --paper:#FAF6EC; --apple-soft:#DDE5CF; --rose:#CF7F96;
@@ -38,11 +38,12 @@
     /* шрифты как в первом видео */
     --head:"Forum", "Cormorant Garamond", serif;      /* крупные заглавные заголовки */
     --body:"Jost", system-ui, sans-serif;              /* тонкий основной текст */
-    --script:"Marck Script", cursive;                  /* каллиграфические фразы */
-    --note:"Caveat", cursive;                          /* карандашные заметки на полях */
+    --script:"Great Vibes", "Marck Script", cursive;                  /* каллиграфические фразы */
+    --note:"Cormorant Garamond", Georgia, serif;                          /* карандашные заметки на полях */
     --serif:"Cormorant Garamond", Georgia, serif;
     --hand:"Caveat", cursive;
     /* Лило: рыжий той-пудель */
+    --accent:#5E7348; --accent-soft:rgba(94,115,72,.22); --card:#FFFDF8;
     --lilo:#A9592C; --lilo-d:#86421F; --lilo-l:#C27A45;
   }
   *{box-sizing:border-box;margin:0;padding:0}
@@ -301,8 +302,35 @@
   @keyframes eq{0%,100%{height:5px}50%{height:18px}}
 
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+  /* ===== Единая система оформления (по профессиональным приглашениям) ===== */
+  h2{color:var(--accent);font-size:clamp(36px,10.4vw,50px);letter-spacing:.03em}
+  .eyebrow{font-family:var(--body);font-weight:400;font-size:11.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--rose);margin-bottom:10px}
+  .lead,.greeting{color:var(--accent);font-size:clamp(34px,9.6vw,42px);line-height:1.15}
+  .greeting{color:var(--ink);font-family:var(--serif);font-style:italic;font-size:clamp(28px,7.8vw,34px)}
+  .sign{font-size:44px}
+  .note{font-style:italic;font-size:18px;color:var(--ink-soft)}
+  .sketch{stroke:var(--accent)}
+  .btn{font-size:12.5px;font-weight:400;letter-spacing:.16em;text-transform:uppercase;padding:13px 26px;border-color:var(--accent);color:var(--accent);background:rgba(255,253,248,.6)}
+  .btn:hover{background:var(--accent);color:#fff}
+  .lace{display:block;width:100%;height:22px}
+  .lace.down{transform:scaleY(-1)}
+  .cal,.cd-card,.wish{background:var(--card);border:1px solid var(--accent-soft);border-radius:18px;box-shadow:0 12px 30px rgba(94,115,72,.07)}
+  .cd-card{max-width:360px;margin:30px auto 0;padding:20px 12px 22px}
+  .cd-card .lead{margin-bottom:4px}
+  .countdown{margin-top:10px}
+  .countdown b{color:var(--accent)}
+  .countdown i{color:var(--accent-soft)}
+  .wishes{display:grid;gap:14px;margin-top:8px;text-align:center}
+  .wish{padding:20px 20px 18px}
+  .wish h3{font-family:var(--body);font-weight:400;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--rose);margin-bottom:8px}
+  .wish p{font-size:16px;color:var(--ink-soft)}
+  .band .snap{background:#FFFDF8}
+  .palette span{font-family:var(--note);font-style:italic;font-size:15px}
+  .snap figcaption,.group-photo figcaption{font-family:var(--note);font-style:italic;font-size:14.5px}
+  footer .made{font-size:28px}
 </style>
-</head>
+
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -357,6 +385,12 @@
   <use href="#swallow" x="-200" y="8" width="34" height="21" fill="#CF7F96" transform="scale(-1 1)"/>
   <use href="#horn" x="136" y="7" width="28" height="22" stroke="#8FA673"/>
  </symbol>
+    <pattern id="lacePat" width="22" height="22" patternUnits="userSpaceOnUse">
+      <rect y="11" width="22" height="11" style="fill:var(--apple-soft)"/>
+      <circle cx="11" cy="11" r="11" style="fill:var(--apple-soft)"/>
+      <circle cx="11" cy="9" r="2.3" style="fill:var(--paper)"/>
+      <circle cx="4" cy="17" r="1" style="fill:var(--paper)"/><circle cx="18" cy="17" r="1" style="fill:var(--paper)"/>
+    </pattern>
     <symbol id="heart" viewBox="0 0 42 40">
       <path d="M21 37C9 28 2 21 2 12.5C2 6.5 6.8 2 12.4 2C16 2 19.2 4 21 7C22.8 4 26 2 29.6 2C35.2 2 40 6.5 40 12.5C40 21 33 28 21 37Z"/>
     </symbol>
@@ -523,7 +557,7 @@
     </div>
   </section>
 
-  <svg class="tear" aria-hidden="true"><use href="#tearTop"/></svg>
+  <svg class="lace" aria-hidden="true"><rect width="100%" height="100%" fill="url(#lacePat)"/></svg>
   <div class="band">
     <section class="knew reveal">
       <h2>Узнали?</h2>
@@ -534,11 +568,12 @@
       <div class="polaroid"><div class="ph" id="couplePhoto">здесь будет наше фото</div><div class="cap">мы 🤍</div></div>
     </section>
   </div>
-  <svg class="tear down" aria-hidden="true"><use href="#tearTop"/></svg>
+  <svg class="lace down" aria-hidden="true"><rect width="100%" height="100%" fill="url(#lacePat)"/></svg>
 
   <svg class="orn" viewBox="0 0 300 36" aria-hidden="true"><use href="#orn"/></svg>
   <!-- ИСТОРИЯ -->
   <section class="reveal">
+    <p class="eyebrow">как всё началось</p>
     <h2>Наша история</h2>
     <div class="story">
       <div class="st"><h3>Прага, 2022</h3><p>Наше первое знакомство длилось меньше пяти минут. Иногда этого достаточно.</p></div>
@@ -552,6 +587,7 @@
 
   <!-- КОГДА -->
   <section class="reveal">
+    <p class="eyebrow">сохраните дату</p>
     <h2>Когда?</h2>
     <p class="soft">Давайте отметим эту дату в календарях, чтобы точно не забыть</p>
     <div class="cal" aria-label="11 июня 2027, пятница">
@@ -563,18 +599,21 @@
       <a class="btn" id="gcal" target="_blank" rel="noopener">Добавить в Google Календарь</a>
       <a class="btn" id="ical" download="svadba-vladislav-aleksandra.ics">Добавить в календарь iPhone</a>
     </div>
-    <p class="lead" style="font-size:26px;margin-top:34px">до нашего вечера</p>
+    <div class="cd-card">
+    <p class="lead">до нашего вечера</p>
     <div class="countdown" id="count">
       <div><b id="cd-d">—</b><span>дней</span></div><i>:</i>
       <div><b id="cd-h">—</b><span>часов</span></div><i>:</i>
       <div><b id="cd-m">—</b><span>минут</span></div><i>:</i>
       <div><b id="cd-s">—</b><span>секунд</span></div>
     </div>
+    </div>
   </section>
 
   <svg class="orn" viewBox="0 0 300 36" aria-hidden="true"><use href="#orn"/></svg>
   <!-- ПРОГРАММА -->
   <section class="reveal">
+    <p class="eyebrow">пятница, 11 июня</p>
     <h2>Программа</h2>
     <div class="prog" id="prog"></div>
     <svg viewBox="0 0 220 150" class="sketch" style="width:200px;margin:26px auto 0" aria-hidden="true">
@@ -589,6 +628,7 @@
 
   <!-- МЕСТО -->
   <section class="place reveal">
+    <p class="eyebrow">где нас искать</p>
     <h2>Место</h2>
     <svg viewBox="0 0 300 90" class="sketch" style="width:260px;margin:0 auto" aria-hidden="true">
       <path d="M4 80L46 40L66 58L104 14L134 50L156 34L192 70L226 10L258 46L296 80"/>
@@ -612,7 +652,10 @@
 
   <svg class="orn" viewBox="0 0 300 36" aria-hidden="true"><use href="#orn"/></svg>
   <!-- ДРЕСС-КОД: шёлковые образцы цвета → фото девушек → фото мужчин -->
+  <svg class="lace" aria-hidden="true"><rect width="100%" height="100%" fill="url(#lacePat)"/></svg>
+  <div class="band">
   <section class="reveal dress">
+    <p class="eyebrow">палитра вечера</p>
     <h2>Дресс-код</h2>
     <p>Мы будем рады, если вы поддержите атмосферу нашего дня и выберете наряды в&nbsp;нежных пастельных оттенках.</p>
     <div class="palette">
@@ -641,10 +684,13 @@
       </figure>
     </div>
   </section>
+  </div>
+  <svg class="lace down" aria-hidden="true"><rect width="100%" height="100%" fill="url(#lacePat)"/></svg>
 
   <svg class="orn" viewBox="0 0 300 36" aria-hidden="true"><use href="#orn"/></svg>
   <!-- ДЕТАЛИ -->
   <section class="reveal">
+    <p class="eyebrow">несколько просьб</p>
     <h2>Детали</h2>
     <svg viewBox="0 0 120 130" class="sketch" style="width:96px;margin:0 auto 18px" aria-hidden="true">
       <!-- букет (первое видео) -->
@@ -654,13 +700,12 @@
       <path class="lt" d="M46 40l-4-8M70 40l4-8M58 38V28"/>
       <path d="M60 104C48 96 40 100 44 106C48 110 56 106 60 104ZM60 104C72 96 80 100 76 106C72 110 64 106 60 104ZM60 104L50 120M60 104L70 120"/>
     </svg>
-    <p>Пожалуйста, не&nbsp;дарите нам цветы: нам будет очень жаль оставлять их после праздника. Ваши тёплые слова порадуют нас гораздо больше 🤍</p>
-    <div class="dash"></div>
-    <p>Самый главный подарок для нас&nbsp;— ваше присутствие. Если захотите порадовать нас чем-то ещё, будем благодарны за вклад в&nbsp;наш будущий дом.</p>
-    <div class="dash"></div>
-    <p>Если вы планируете прийти с&nbsp;детьми, пожалуйста, обязательно отметьте это в&nbsp;анкете, чтобы мы могли всё заранее продумать.</p>
-    <div class="dash"></div>
-    <p>Пожалуйста, подтвердите присутствие до&nbsp;<b id="deadline">—</b>. Так мы сможем подготовить всё с&nbsp;любовью к&nbsp;каждому.</p>
+    <div class="wishes">
+      <div class="wish"><h3>цветы</h3><p>Пожалуйста, не&nbsp;дарите нам цветы: нам будет очень жаль оставлять их после праздника. Ваши тёплые слова порадуют нас гораздо больше 🤍</p></div>
+      <div class="wish"><h3>подарки</h3><p>Самый главный подарок для нас&nbsp;— ваше присутствие. Если захотите порадовать нас чем-то ещё, будем благодарны за вклад в&nbsp;наш будущий дом.</p></div>
+      <div class="wish"><h3>дети</h3><p>Если вы планируете прийти с&nbsp;детьми, пожалуйста, обязательно отметьте это в&nbsp;анкете, чтобы мы могли всё заранее продумать.</p></div>
+      <div class="wish"><h3>ваш ответ</h3><p>Пожалуйста, подтвердите присутствие до&nbsp;<b id="deadline">—</b>. Так мы сможем подготовить всё с&nbsp;любовью к&nbsp;каждому.</p></div>
+    </div>
   </section>
 
   <!-- АЛЬБОМ -->
@@ -680,6 +725,7 @@
       <circle cx="204" cy="76" r="5"/><circle cx="215" cy="77" r="4.5"/><circle cx="210" cy="70" r="4.5"/>
       <path class="lt" d="M110 65.5l1-3M210 65.5l1-3"/>
     </svg>
+    <p class="eyebrow">на память</p>
     <h2>Общий альбом</h2>
     <p>Снимайте всё! На празднике будет QR-код: через него все ваши фото и видео соберутся в один общий альбом.</p>
     <p class="soft">А после праздника кадры можно будет загрузить прямо сюда, на этот сайт.</p>
@@ -687,7 +733,7 @@
   </section>
 
   <!-- АНКЕТА -->
-  <svg class="tear" aria-hidden="true"><use href="#tearTop"/></svg>
+  <svg class="lace" aria-hidden="true"><rect width="100%" height="100%" fill="url(#lacePat)"/></svg>
   <div class="band">
     <section class="reveal" id="rsvp">
       <h2>Анкета гостя</h2>
@@ -803,7 +849,7 @@
       </div>
     </section>
   </div>
-  <svg class="tear down" aria-hidden="true"><use href="#tearTop"/></svg>
+  <svg class="lace down" aria-hidden="true"><rect width="100%" height="100%" fill="url(#lacePat)"/></svg>
 
   <!-- КОНТАКТЫ -->
   <section class="reveal" style="padding-bottom:20px">
