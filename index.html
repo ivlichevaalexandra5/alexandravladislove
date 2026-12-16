@@ -216,6 +216,11 @@
   .looks.men{grid-template-columns:repeat(5,1fr);max-width:520px;margin-left:auto;margin-right:auto}
   .group-photo{margin:18px auto 0;max-width:560px}
   /* дресс-код */
+  .palette{display:flex;justify-content:center;gap:clamp(6px,2.4vw,10px);margin:24px 0 8px}
+  .palette div{display:flex;flex-direction:column;align-items:center;gap:7px}
+  .palette i{display:block;width:clamp(40px,13vw,50px);aspect-ratio:1}
+  .palette span{font-family:'Caveat',cursive;font-size:16px;color:var(--ink-soft)}
+  .cd-tz{font-size:18px;margin-top:12px}
   .silk{display:flex;justify-content:center;gap:clamp(6px,2.4vw,14px);margin:26px 0 8px}
   .silk figure{display:flex;flex-direction:column;align-items:center;gap:8px;flex:0 1 64px}
   .silk img{width:100%;max-width:64px;height:auto;aspect-ratio:1;border-radius:50%;box-shadow:0 6px 14px rgba(110,95,70,.16),inset 0 0 0 1px rgba(0,0,0,.03)}
@@ -565,6 +570,7 @@
       <div><b id="cd-m">—</b><span>минут</span></div><i>:</i>
       <div><b id="cd-s">—</b><span>секунд</span></div>
     </div>
+    <p class="note cd-tz" id="cdTz">до 16:00 по времени Алматы</p>
   </section>
 
   <svg class="orn" viewBox="0 0 300 36" aria-hidden="true"><use href="#orn"/></svg>
@@ -610,12 +616,12 @@
   <section class="reveal dress">
     <h2>Дресс-код</h2>
     <p>Мы будем рады, если вы поддержите атмосферу нашего дня и выберете наряды в&nbsp;нежных пастельных оттенках.</p>
-    <div class="silk">
-      <figure><img src="img/dress/sw-milk.webp" alt="" width="120" height="120"><figcaption>молочный</figcaption></figure>
-      <figure><img src="img/dress/sw-apple.webp" alt="" width="120" height="120"><figcaption>яблочный</figcaption></figure>
-      <figure><img src="img/dress/sw-powder.webp" alt="" width="120" height="120"><figcaption>пудровый</figcaption></figure>
-      <figure><img src="img/dress/sw-cream.webp" alt="" width="120" height="120"><figcaption>сливочный</figcaption></figure>
-      <figure><img src="img/dress/sw-sky.webp" alt="" width="120" height="120"><figcaption>небесный</figcaption></figure>
+    <div class="palette">
+      <div><i style="background:#F8F4E9;box-shadow:inset 0 0 0 1px #E4DCCB"></i><span>молочный</span></div>
+      <div><i style="background:#C4D2AE"></i><span>яблочный</span></div>
+      <div><i style="background:#EFC3CF"></i><span>пудровый</span></div>
+      <div><i style="background:#F6E4A0"></i><span>сливочный</span></div>
+      <div><i style="background:#C1D9E9"></i><span>небесный</span></div>
     </div>
 
     <div class="look-card">
@@ -1018,6 +1024,7 @@ function tick(){
   $("#cd-s").textContent = pad(Math.floor(t / 1e3) % 60);
 }
 tick(); setInterval(tick, 1000);
+(() => { const m = /T(\d\d:\d\d)/.exec(CONFIG.date), el = $("#cdTz"); if (m && el) el.textContent = "до " + m[1] + " по времени Алматы"; })();
 
 /* ----- Карты ----- */
 $("#map2gis").href = "https://2gis.kz/almaty/search/" + encodeURIComponent("Tabi Village");
