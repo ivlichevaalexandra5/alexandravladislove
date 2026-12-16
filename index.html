@@ -47,8 +47,7 @@
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--paper) url(img/silk.webp) center/cover no-repeat;pointer-events:none}
-  body{background:transparent;color:var(--ink);font-family:var(--body);font-weight:300;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  body{background:var(--paper);color:var(--ink);font-family:var(--body);font-weight:300;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
   img,svg{display:block}
   button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   b,strong{font-weight:500}
@@ -288,19 +287,6 @@
   footer .draft{display:block;font-family:var(--note);font-size:16px;color:var(--rose);margin-top:8px}
 
   /* ---------- «включили?» (второе видео), только если есть музыка ---------- */
-  #sound{position:fixed;inset:0;z-index:80;background:var(--paper) url(img/silk.webp) center/cover;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;transition:opacity .8s}
-  #sound.on{display:flex}
-  #sound.gone{opacity:0;pointer-events:none}
-  .snd-names{font-family:var(--head);font-size:clamp(30px,9vw,44px);line-height:1.15;text-transform:uppercase;letter-spacing:.04em;max-width:9em}
-  .snd-names i{display:block;font-style:normal;font-family:var(--script);text-transform:none;color:var(--rose);font-size:.9em;margin:4px 0}
-  .snd-date{font-family:var(--head);font-size:20px;letter-spacing:.24em;color:var(--ink-soft);margin-top:16px}
-  .snd-player{display:flex;align-items:center;gap:26px;margin-top:54px}
-  .snd-ic svg{width:22px;height:22px;fill:var(--pencil);opacity:.6}
-  .snd-play{width:74px;height:74px;border-radius:50%;background:rgba(255,253,248,.85);box-shadow:0 10px 26px rgba(120,100,70,.18),inset 0 0 0 1px rgba(207,127,150,.35);display:flex;align-items:center;justify-content:center;animation:pulse 2.4s ease-in-out infinite}
-  .snd-play svg{width:30px;height:30px;fill:var(--rose);margin-left:4px}
-  @keyframes pulse{0%,100%{box-shadow:0 10px 26px rgba(120,100,70,.18),0 0 0 0 rgba(239,195,207,.6),inset 0 0 0 1px rgba(207,127,150,.35)}50%{box-shadow:0 10px 26px rgba(120,100,70,.18),0 0 0 14px rgba(239,195,207,0),inset 0 0 0 1px rgba(207,127,150,.35)}}
-  .snd-cap{font-family:var(--script);font-size:24px;color:var(--ink-soft);margin-top:16px}
-  .snd-mute{margin-top:34px;font-size:14px;letter-spacing:.08em;color:var(--pencil);text-decoration:underline;text-underline-offset:4px}
   .music{position:fixed;right:14px;bottom:14px;z-index:40;width:46px;height:46px;border-radius:50%;background:var(--paper);box-shadow:0 6px 18px rgba(0,0,0,.1);display:none;align-items:center;justify-content:center}
   .music.on{display:flex}
   .music .eq{display:none;gap:3px;align-items:flex-end;height:18px}
@@ -376,18 +362,6 @@
 </svg>
 
 <!-- «Включили? Ну тогда погнали» — появляется, только если в настройках есть музыка -->
-<div id="sound">
-  <div class="snd-names">Владислав <i>&amp;</i> Александра</div>
-  <div class="snd-date">11 · 06 · 2027</div>
-  <div class="snd-player">
-    <span class="snd-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 6 3 12l8 6zM21 6l-8 6 8 6z"/></svg></span>
-    <button class="snd-play" id="sndPlay" type="button" aria-label="Включить музыку и открыть приглашение"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg></button>
-    <span class="snd-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m13 6 8 6-8 6zM3 6l8 6-8 6z"/></svg></span>
-  </div>
-  <p class="snd-cap">включите музыку</p>
-  <button class="snd-mute" id="sndMute" type="button">открыть без звука</button>
-</div>
-
 <main id="site">
 
   <section class="intro" id="intro">
@@ -1018,75 +992,17 @@ function startIntro(){
   });
 })();
 
-/* ----- Музыка -----
-   Если в CONFIG.music указан mp3, играет он. Иначе — своя музыкальная шкатулка:
-   нежный вальс, сочинённый для сайта, синтезируется прямо в браузере (без файлов). */
-function musicBox(){
-  const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return null;
-  const ctx = new AC(), out = ctx.createGain(); out.gain.value = .55;
-  // мягкая «комната»: свёртка с затухающим шумом
-  const rev = ctx.createConvolver(), len = ctx.sampleRate * 2.6, ir = ctx.createBuffer(2, len, ctx.sampleRate);
-  for (let c = 0; c < 2; c++){ const d = ir.getChannelData(c); for (let i = 0; i < len; i++) d[i] = (Math.random()*2-1) * Math.pow(1 - i/len, 3.2); }
-  rev.buffer = ir;
-  const wet = ctx.createGain(); wet.gain.value = .32; const dry = ctx.createGain(); dry.gain.value = .8;
-  out.connect(dry).connect(ctx.destination); out.connect(rev).connect(wet).connect(ctx.destination);
-  const hz = m => 440 * Math.pow(2, (m - 69) / 12);
-  const tine = (m, t, v, dec) => {                       // один «зубчик» шкатулки
-    [[1,1],[2,.28],[3,.09],[4.2,.05]].forEach(([k, a]) => {
-      const o = ctx.createOscillator(), g = ctx.createGain();
-      o.type = "sine"; o.frequency.value = hz(m) * k;
-      g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v * a, t + .004);
-      g.gain.exponentialRampToValueAtTime(.0001, t + dec / (k > 1 ? k * .8 : 1));
-      o.connect(g).connect(out); o.start(t); o.stop(t + dec + .1);
-    });
-  };
-  // вальс ре мажор: [нота, доли] по тактам + аккорд такта [бас, терция, квинта]
-  const BARS = [
-    [[[69,1],[74,1],[73,1]],[38,62,66]], [[[71,2],[69,1]],[43,59,62]], [[[71,1],[74,1],[78,1]],[47,62,66]], [[[76,3]],[45,61,64]],
-    [[[74,1],[71,1],[74,1]],[43,59,62]], [[[79,2],[78,1]],[40,59,64]], [[[76,1],[73,1],[69,1]],[45,61,64]], [[[74,3]],[38,62,66]],
-    [[[78,1],[76,1],[74,1]],[38,62,66]], [[[73,2],[69,1]],[45,61,64]], [[[71,1],[74,1],[79,1]],[43,59,62]], [[[78,3]],[38,62,66]],
-    [[[79,1],[78,1],[76,1]],[40,59,64]], [[[76,1],[74,1],[73,1]],[45,61,64]], [[[74,1],[73,1],[71,1]],[43,59,62]], [[[74,3]],[38,62,66]]
-  ];
-  const beat = .62; let next = 0, bar = 0, timer = 0, playing = false;
-  const sched = () => {
-    while (next < ctx.currentTime + 1.2){
-      const [mel, ch] = BARS[bar % BARS.length]; let t = next;
-      tine(ch[0] + 12, next, .16, 2.4);                           // бас на раз
-      tine(ch[1] + 12, next + beat, .07, 1.2); tine(ch[2] + 12, next + beat, .06, 1.2);
-      tine(ch[1] + 12, next + 2*beat, .07, 1.2); tine(ch[2] + 12, next + 2*beat, .06, 1.2);
-      mel.forEach(([m, d]) => { tine(m + 12, t, .24, 2); t += d * beat; });
-      next += 3 * beat; bar++;
-    }
-  };
-  return {
-    get paused(){ return !playing; },
-    play(){ if (playing) return Promise.resolve(); playing = true; ctx.resume(); if (next < ctx.currentTime) next = ctx.currentTime + .08; sched(); timer = setInterval(sched, 300); out.gain.setTargetAtTime(.55, ctx.currentTime, .3); return Promise.resolve(); },
-    pause(){ playing = false; clearInterval(timer); out.gain.setTargetAtTime(0, ctx.currentTime, .25); setTimeout(() => { if (!playing){ ctx.suspend(); next = 0; } }, 900); }
-  };
-}
+/* ----- Музыка: только если в CONFIG.music указан mp3 (сейчас выключена) ----- */
 let audio = null;
 const musicBtn = $("#music");
-function startMusic(){
-  if (audio) return;
-  if (CONFIG.music){ audio = new Audio(CONFIG.music); audio.loop = true; audio.volume = .5; }
-  else audio = musicBox();
-  if (!audio) return;
-  audio.play().catch(()=>{}); musicBtn.classList.add("on", "playing");
+if (CONFIG.music){
+  musicBtn.classList.add("on");
+  musicBtn.addEventListener("click", () => {
+    if (!audio){ audio = new Audio(CONFIG.music); audio.loop = true; audio.volume = .5; }
+    if (audio.paused){ audio.play().catch(()=>{}); musicBtn.classList.add("playing"); } else { audio.pause(); musicBtn.classList.remove("playing"); }
+  });
 }
-const sound = $("#sound");
-const openSite = withMusic => { if (withMusic) startMusic(); else musicBtn.classList.add("on"); sound.classList.add("gone"); setTimeout(() => sound.remove(), 900); startIntro(); };
-if (location.hash !== "#site"){
-  sound.classList.add("on");
-  $("#sndPlay").addEventListener("click", () => openSite(true));
-  $("#sndMute").addEventListener("click", () => openSite(false));
-} else {
-  sound.remove(); musicBtn.classList.add("on"); startIntro();
-}
-musicBtn.addEventListener("click", () => {
-  if (!audio){ startMusic(); return; }
-  if (audio.paused){ audio.play(); musicBtn.classList.add("playing"); } else { audio.pause(); musicBtn.classList.remove("playing"); }
-});
-document.addEventListener("visibilitychange", () => { if (document.hidden && audio && !audio.paused){ audio.pause(); musicBtn.classList.remove("playing"); } });
+startIntro();
 
 /* ----- Появление блоков при прокрутке ----- */
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .12 });
