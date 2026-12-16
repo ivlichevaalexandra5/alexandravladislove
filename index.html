@@ -570,7 +570,6 @@
       <div><b id="cd-m">—</b><span>минут</span></div><i>:</i>
       <div><b id="cd-s">—</b><span>секунд</span></div>
     </div>
-    <p class="note cd-tz" id="cdTz">до 16:00 по времени Алматы</p>
   </section>
 
   <svg class="orn" viewBox="0 0 300 36" aria-hidden="true"><use href="#orn"/></svg>
@@ -1024,7 +1023,6 @@ function tick(){
   $("#cd-s").textContent = pad(Math.floor(t / 1e3) % 60);
 }
 tick(); setInterval(tick, 1000);
-(() => { const m = /T(\d\d:\d\d)/.exec(CONFIG.date), el = $("#cdTz"); if (m && el) el.textContent = "до " + m[1] + " по времени Алматы"; })();
 
 /* ----- Карты ----- */
 $("#map2gis").href = "https://2gis.kz/almaty/search/" + encodeURIComponent("Tabi Village");
